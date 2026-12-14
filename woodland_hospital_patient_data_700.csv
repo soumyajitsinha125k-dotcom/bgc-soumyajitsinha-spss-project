@@ -1,0 +1,701 @@
+PATIENT_ID,HOSPITAL,AGE,GENDER,DEPARTMENT,ADMISSION_TYPE,SEVERITY_LEVEL,LENGTH_OF_STAY_DAYS,WAIT_TIME_MIN,PREVIOUS_VISITS,LAB_TESTS,TREATMENT_COST_INR,INSURANCE_TYPE,DISCHARGE_STATUS,READMITTED_30_DAYS,PATIENT_SATISFACTION,FOLLOWUP_ATTENDED
+WH0001,Woodland Hospital,49,Male,Emergency,Scheduled,Moderate,3,90.0,2,6,28690.57,Government,Routine,No,3.0,Yes
+WH0002,Woodland Hospital,45,Male,General Medicine,Scheduled,Moderate,4,37.0,2,3,36996.57,Employer,Routine,Yes,3.0,Yes
+WH0003,Woodland Hospital,33,Female,Cardiology,Scheduled,Moderate,2,55.0,0,4,36404.8,Private,Routine,Yes,3.0,No
+WH0004,Woodland Hospital,44,Male,General Medicine,Emergency,Moderate,6,70.0,1,2,47462.58,Private,Routine,No,3.0,Yes
+WH0005,Woodland Hospital,39,Male,Cardiology,Emergency,Moderate,4,43.0,1,6,49092.2,Private,Routine,No,4.0,No
+WH0006,Woodland Hospital,55,Male,Cardiology,Scheduled,High,8,51.0,0,7,70279.94,Private,Routine,No,3.0,Yes
+WH0007,Woodland Hospital,46,Female,Orthopedics,Emergency,High,5,73.0,0,9,63854.07,Private,Routine,No,3.0,Yes
+WH0008,Woodland Hospital,59,Male,Neurology,Scheduled,High,6,10.0,0,2,65031.22,Self-pay,Routine,No,3.0,Yes
+WH0009,Woodland Hospital,62,Female,Neurology,Scheduled,Moderate,4,5.0,3,2,46911.16,Private,Routine,No,4.0,Yes
+WH0010,Woodland Hospital,34,Female,General Medicine,Scheduled,Low,1,41.0,0,2,20218.34,Private,Routine,Yes,4.0,Yes
+WH0011,Woodland Hospital,35,Female,Cardiology,Emergency,Moderate,8,43.0,1,4,64448.1,Private,Routine,No,4.0,Yes
+WH0012,Woodland Hospital,32,Male,Orthopedics,Emergency,Moderate,7,60.0,1,3,61080.52,Employer,Routine,No,3.0,No
+WH0013,Woodland Hospital,40,Female,General Medicine,Emergency,Low,2,38.0,1,2,23779.41,Government,Routine,No,5.0,Yes
+WH0014,Woodland Hospital,61,Male,Cardiology,Emergency,High,7,63.0,1,3,74329.87,Government,Further Care,No,3.0,Yes
+WH0015,Woodland Hospital,15,Male,General Medicine,Emergency,High,5,54.0,1,5,61307.02,Employer,Routine,Yes,3.0,Yes
+WH0016,Woodland Hospital,29,Male,General Medicine,Emergency,Low,4,36.0,0,2,32254.4,Private,Routine,No,5.0,Yes
+WH0017,Woodland Hospital,35,Female,General Medicine,Emergency,Low,2,33.0,4,3,23912.75,Government,Routine,No,5.0,Yes
+WH0018,Woodland Hospital,65,Male,General Medicine,Emergency,Low,2,79.0,0,2,23163.31,Government,Further Care,No,4.0,No
+WH0019,Woodland Hospital,64,Female,Cardiology,Emergency,High,5,39.0,2,13,65017.15,Private,Further Care,No,3.0,No
+WH0020,Woodland Hospital,40,Male,Pediatrics,Emergency,Moderate,3,47.0,2,4,31055.95,Private,Routine,No,3.0,Yes
+WH0021,Woodland Hospital,42,Female,Pediatrics,Emergency,High,6,46.0,1,10,63600.66,Private,Routine,Yes,4.0,Yes
+WH0022,Woodland Hospital,30,Female,Cardiology,Emergency,Moderate,7,35.0,2,8,64547.68,Private,Routine,No,3.0,Yes
+WH0023,Woodland Hospital,62,Female,Cardiology,Emergency,High,5,39.0,1,12,70070.74,Government,Routine,No,3.0,No
+WH0024,Woodland Hospital,73,Female,Cardiology,Emergency,Moderate,6,46.0,2,3,46245.99,Private,Routine,Yes,4.0,Yes
+WH0025,Woodland Hospital,34,Male,Orthopedics,Scheduled,High,4,56.0,1,6,47301.9,Private,Routine,No,3.0,Yes
+WH0026,Woodland Hospital,48,Female,General Medicine,Emergency,Moderate,3,13.0,3,7,35945.2,Private,Routine,No,3.0,Yes
+WH0027,Woodland Hospital,35,Female,Orthopedics,Emergency,High,6,64.0,2,6,61684.2,Private,Routine,No,3.0,Yes
+WH0028,Woodland Hospital,38,Male,Orthopedics,Emergency,Moderate,5,57.0,0,3,40143.14,Government,Routine,Yes,2.0,Yes
+WH0029,Woodland Hospital,32,Male,Emergency,Scheduled,Moderate,3,40.0,1,4,27135.12,Employer,Routine,Yes,3.0,Yes
+WH0030,Woodland Hospital,20,Male,Pediatrics,Emergency,High,7,42.0,0,6,57272.57,,Routine,Yes,4.0,Yes
+WH0031,Woodland Hospital,42,Female,General Medicine,Emergency,Moderate,6,,0,2,47981.39,Government,Routine,No,4.0,Yes
+WH0032,Woodland Hospital,33,Female,Neurology,Scheduled,Moderate,3,42.0,2,1,46472.63,Private,Routine,No,3.0,No
+WH0033,Woodland Hospital,22,Male,Cardiology,Scheduled,Low,2,30.0,0,1,31427.96,Government,Routine,No,5.0,Yes
+WH0034,Woodland Hospital,50,Female,General Medicine,Emergency,Low,2,46.0,0,2,19530.33,Private,Routine,No,4.0,Yes
+WH0035,Woodland Hospital,24,Male,General Medicine,Emergency,Low,3,19.0,1,4,29829.92,Private,Routine,No,3.0,No
+WH0036,Woodland Hospital,26,Female,Emergency,Emergency,Moderate,5,26.0,2,4,39623.54,Government,Routine,No,4.0,Yes
+WH0037,Woodland Hospital,28,Male,Pediatrics,Emergency,Low,10,24.0,1,4,53722.06,Private,Routine,No,3.0,Yes
+WH0038,Woodland Hospital,23,Male,General Medicine,Scheduled,High,5,57.0,2,9,63326.34,Self-pay,Routine,Yes,3.0,Yes
+WH0039,Woodland Hospital,68,Female,General Medicine,Scheduled,Moderate,6,41.0,3,5,50585.41,Government,Routine,No,4.0,No
+WH0040,Woodland Hospital,52,Female,Emergency,Emergency,High,5,61.0,1,8,48521.42,Private,Routine,No,3.0,Yes
+WH0041,Woodland Hospital,48,Male,Cardiology,Emergency,Low,3,36.0,2,3,37512.75,Government,Routine,No,4.0,Yes
+WH0042,Woodland Hospital,35,Female,Emergency,Emergency,Moderate,4,51.0,3,3,34497.42,Employer,Routine,No,4.0,No
+WH0043,Woodland Hospital,39,Female,Emergency,Emergency,Moderate,4,68.0,1,4,44727.08,Government,Routine,No,3.0,Yes
+WH0044,Woodland Hospital,46,Male,General Medicine,Emergency,Moderate,3,68.0,0,5,32310.08,Self-pay,Routine,No,3.0,Yes
+WH0045,Woodland Hospital,4,Female,Pediatrics,Emergency,Low,3,35.0,0,1,12202.05,Employer,Routine,No,5.0,Yes
+WH0046,Woodland Hospital,51,Female,Cardiology,Emergency,Moderate,10,83.0,2,7,82450.39,Employer,Routine,No,4.0,Yes
+WH0047,Woodland Hospital,92,Female,Pediatrics,Scheduled,Low,4,34.0,1,1,30023.48,Self-pay,Routine,No,4.0,Yes
+WH0048,Woodland Hospital,39,Male,General Medicine,Emergency,Moderate,3,81.0,3,5,32277.46,Employer,Routine,No,3.0,No
+WH0049,Woodland Hospital,29,Male,Orthopedics,Emergency,Moderate,7,80.0,1,4,51434.35,Government,Further Care,No,,Yes
+WH0050,Woodland Hospital,15,Female,General Medicine,Scheduled,Low,4,41.0,1,5,42111.32,Government,Routine,No,4.0,No
+WH0051,Woodland Hospital,59,Male,Emergency,Emergency,Moderate,3,49.0,2,6,34920.7,Private,Routine,No,4.0,Yes
+WH0052,Woodland Hospital,58,Male,Pediatrics,Emergency,Low,1,77.0,1,0,12105.89,Government,Further Care,No,3.0,No
+WH0053,Woodland Hospital,125,Male,Orthopedics,Scheduled,Low,1,27.0,0,0,14426.5,Government,Routine,No,5.0,Yes
+WH0054,Woodland Hospital,17,Male,Cardiology,Emergency,Moderate,6,69.0,5,1,57409.21,Self-pay,Routine,Yes,3.0,Yes
+WH0055,Woodland Hospital,28,Female,Neurology,Emergency,Low,1,25.0,3,1,9066.42,Government,Routine,No,4.0,Yes
+WH0056,Woodland Hospital,35,Male,General Medicine,Emergency,High,11,35.0,0,6,76599.61,Government,Routine,No,3.0,Yes
+WH0057,Woodland Hospital,24,Female,Orthopedics,Emergency,Low,4,53.0,1,3,30314.28,Self-pay,Routine,No,3.0,Yes
+WH0058,Woodland Hospital,33,Male,Emergency,Emergency,Moderate,3,62.0,0,2,25890.81,Employer,Routine,No,,No
+WH0059,Woodland Hospital,25,Male,General Medicine,Emergency,Moderate,5,42.0,0,2,41018.13,Government,Routine,No,4.0,No
+WH0060,Woodland Hospital,76,Male,Pediatrics,Scheduled,Low,2,34.0,2,1,3952.04,Private,Routine,No,4.0,Yes
+WH0061,Woodland Hospital,50,Female,Cardiology,Scheduled,Moderate,4,54.0,2,5,46976.57,Employer,Routine,No,4.0,Yes
+WH0062,Woodland Hospital,33,Male,Pediatrics,Scheduled,Moderate,2,,2,2,28565.74,Employer,Routine,Yes,2.0,Yes
+WH0063,Woodland Hospital,17,Female,Emergency,Scheduled,Low,1,25.0,2,3,16035.1,Employer,Routine,No,3.0,Yes
+WH0064,Woodland Hospital,51,Male,Emergency,Emergency,High,7,37.0,2,3,60460.42,Private,Routine,No,4.0,Yes
+WH0065,Woodland Hospital,22,Male,general medicine,Emergency,Low,2,73.0,1,3,16127.5,Government,Routine,No,4.0,Yes
+WH0066,Woodland Hospital,22,Female,Pediatrics,Scheduled,High,4,21.0,2,6,46617.57,Employer,Routine,No,4.0,Yes
+WH0067,Woodland Hospital,59,Female,General Medicine,Scheduled,Moderate,3,22.0,1,5,37228.52,Government,Routine,Yes,4.0,Yes
+WH0068,Woodland Hospital,19,Male,Orthopedics,Emergency,Moderate,6,45.0,1,1,55597.16,Government,Routine,Yes,5.0,Yes
+WH0069,Woodland Hospital,64,Male,Cardiology,Scheduled,High,4,42.0,4,8,51597.23,Private,Routine,No,3.0,Yes
+WH0070,Woodland Hospital,60,Male,Neurology,Scheduled,Moderate,6,38.0,2,4,61313.2,Private,Routine,No,4.0,Yes
+WH0071,Woodland Hospital,47,Male,Emergency,Scheduled,High,6,67.0,2,7,49284.19,Private,Routine,Yes,4.0,No
+WH0072,Woodland Hospital,14,Female,Orthopedics,Emergency,Low,9,54.0,0,2,59604.17,Self-pay,Routine,No,5.0,Yes
+WH0073,Woodland Hospital,31,Male,Emergency,Emergency,Moderate,4,53.0,1,3,38478.19,Private,Routine,No,3.0,Yes
+WH0074,Woodland Hospital,20,Male,Cardiology,Emergency,Moderate,6,42.0,0,3,45085.16,Employer,Routine,No,3.0,Yes
+WH0075,Woodland Hospital,29,Male,Cardiology,Emergency,Moderate,3,39.0,3,5,38619.44,Government,Routine,No,4.0,No
+WH0076,Woodland Hospital,32,Male,Cardiology,Emergency,Moderate,5,52.0,1,3,48652.89,Self-pay,Further Care,No,4.0,Yes
+WH0077,Woodland Hospital,41,Female,Neurology,Scheduled,Moderate,2,51.0,1,2,33349.45,Employer,Routine,No,4.0,Yes
+WH0078,Woodland Hospital,52,Female,Cardiology,Emergency,Low,2,61.0,1,5,34806.82,Government,Routine,No,4.0,Yes
+WH0079,Woodland Hospital,24,Male,General Medicine,Emergency,Low,4,42.0,0,2,43910.24,Employer,Further Care,No,5.0,No
+WH0080,Woodland Hospital,16,Male,Cardiology,Scheduled,Moderate,3,40.0,0,2,37549.14,,Routine,No,3.0,Yes
+WH0081,Woodland Hospital,48,Female,Cardiology,Scheduled,High,5,48.0,0,4,61111.49,Employer,Further Care,No,3.0,No
+WH0082,Woodland Hospital,125,Male,Orthopedics,Scheduled,Low,2,61.0,0,3,29369.5,Self-pay,Routine,No,,Yes
+WH0083,Woodland Hospital,50,Male,Emergency,Scheduled,Low,2,15.0,1,1,17465.9,Private,Routine,No,5.0,Yes
+WH0084,Woodland Hospital,87,Female,General Medicine,Emergency,Moderate,4,53.0,3,3,40937.26,Private,Routine,Yes,4.0,Yes
+WH0085,Woodland Hospital,36,Female,Emergency,Emergency,Moderate,5,39.0,2,5,40713.15,Government,Routine,No,3.0,Yes
+WH0086,Woodland Hospital,55,Female,General Medicine,Emergency,Moderate,3,62.0,4,2,31205.95,Government,Routine,No,4.0,Yes
+WH0087,Woodland Hospital,53,Male,Emergency,Emergency,Moderate,6,30.0,1,4,46053.69,Self-pay,Routine,No,5.0,Yes
+WH0088,Woodland Hospital,52,Male,General Medicine,Emergency,Moderate,4,43.0,2,2,43386.5,Private,Routine,No,4.0,Yes
+WH0089,Woodland Hospital,63,Male,Cardiology,Emergency,Moderate,10,54.0,1,7,83664.52,Private,Further Care,No,3.0,Yes
+WH0090,Woodland Hospital,36,Male,cardiology,Emergency,High,8,86.0,3,7,80618.73,Self-pay,Routine,No,1.0,Yes
+WH0091,Woodland Hospital,20,Male,General Medicine,Scheduled,High,5,63.0,1,7,48855.42,Government,Further Care,No,4.0,Yes
+WH0092,Woodland Hospital,52,Male,General Medicine,Emergency,Moderate,8,62.0,1,5,56482.68,Employer,Routine,No,3.0,Yes
+WH0093,Woodland Hospital,40,Male,Pediatrics,Scheduled,Moderate,4,29.0,1,2,36953.7,Employer,Routine,Yes,4.0,Yes
+WH0094,Woodland Hospital,37,Male,Orthopedics,Emergency,Moderate,4,62.0,0,1,46396.74,Government,Routine,No,3.0,Yes
+WH0095,Woodland Hospital,50,Female,General Medicine,Scheduled,High,8,36.0,2,8,68675.55,Government,Routine,Yes,5.0,Yes
+WH0096,Woodland Hospital,13,Female,General Medicine,Scheduled,Moderate,2,34.0,1,2,27430.79,Private,Routine,No,4.0,Yes
+WH0097,Woodland Hospital,76,Female,Emergency,Emergency,Low,2,68.0,0,2,15936.24,Government,Routine,No,3.0,Yes
+WH0098,Woodland Hospital,57,Male,Neurology,Emergency,High,4,52.0,1,4,57006.35,Private,Routine,No,4.0,No
+WH0099,Woodland Hospital,40,Male,Neurology,Scheduled,Moderate,4,52.0,1,3,43867.49,Private,Routine,No,4.0,No
+WH0100,Woodland Hospital,49,Female,Neurology,Scheduled,Moderate,4,61.0,0,7,41007.49,Private,Routine,No,4.0,Yes
+WH0101,Woodland Hospital,37,Female,General Medicine,Emergency,High,7,28.0,2,9,63790.89,Private,Routine,Yes,5.0,No
+WH0102,Woodland Hospital,29,Female,Emergency,Emergency,Moderate,5,57.0,1,1,36304.26,Private,Routine,No,4.0,Yes
+WH0103,Woodland Hospital,40,Female,Orthopedics,Emergency,Low,10,32.0,2,3,62932.06,Government,Routine,Yes,4.0,Yes
+WH0104,Woodland Hospital,76,Male,Cardiology,Emergency,Moderate,7,64.0,5,0,57641.81,Government,Routine,No,4.0,Yes
+WH0105,Woodland Hospital,46,Male,Emergency,Emergency,Moderate,4,64.0,0,4,38034.69,Government,Routine,No,4.0,Yes
+WH0106,Woodland Hospital,17,Male,Orthopedics,Emergency,Moderate,5,59.0,2,1,44026.09,Private,Routine,No,4.0,No
+WH0107,Woodland Hospital,40,Female,General Medicine,Emergency,Moderate,6,53.0,2,4,53176.07,Government,Routine,No,2.0,No
+WH0108,Woodland Hospital,48,Female,General Medicine,Emergency,High,6,73.0,3,4,56586.81,Government,Routine,No,3.0,No
+WH0109,Woodland Hospital,27,Female,General Medicine,Emergency,Moderate,3,34.0,2,5,32462.49,Government,Routine,No,4.0,No
+WH0110,Woodland Hospital,40,Male,Pediatrics,Emergency,Moderate,3,68.0,1,7,38957.62,Self-pay,Routine,No,3.0,Yes
+WH0111,Woodland Hospital,47,Male,Emergency,Emergency,Moderate,4,53.0,0,2,36564.88,Government,Routine,No,4.0,Yes
+WH0112,Woodland Hospital,48,Female,Pediatrics,Emergency,Low,7,45.0,1,5,42912.96,Self-pay,Routine,No,4.0,Yes
+WH0113,Woodland Hospital,33,Female,Pediatrics,Scheduled,Moderate,3,39.0,3,1,36641.89,Private,Routine,No,4.0,Yes
+WH0114,Woodland Hospital,40,Female,General Medicine,Scheduled,High,5,62.0,1,7,58372.81,Private,Routine,No,4.0,Yes
+WH0115,Woodland Hospital,38,Male,Emergency,Scheduled,Low,3,42.0,3,3,19210.1,Private,Routine,No,5.0,Yes
+WH0116,Woodland Hospital,79,Male,Emergency,Scheduled,Moderate,5,41.0,3,4,40901.95,Government,Further Care,Yes,4.0,Yes
+WH0117,Woodland Hospital,56,Male,Orthopedics,Scheduled,Moderate,4,33.0,0,5,40268.08,Employer,Routine,No,3.0,Yes
+WH0118,Woodland Hospital,46,Female,General Medicine,Scheduled,Moderate,6,5.0,1,2,33264.89,Private,Routine,No,4.0,No
+WH0119,Woodland Hospital,30,Female,Neurology,Scheduled,High,6,5.0,0,4,72921.97,Government,Routine,No,4.0,Yes
+WH0120,Woodland Hospital,91,Male,Orthopedics,Scheduled,High,6,31.0,6,8,67154.56,Government,Routine,Yes,3.0,Yes
+WH0121,Woodland Hospital,44,Male,Emergency,Scheduled,High,4,38.0,3,10,45145.1,Self-pay,Routine,No,4.0,Yes
+WH0122,Woodland Hospital,57,Male,Cardiology,Emergency,Moderate,4,50.0,2,7,55679.32,Employer,Routine,No,3.0,Yes
+WH0123,Woodland Hospital,61,Female,Cardiology,Emergency,High,11,74.0,2,9,86024.03,Employer,Routine,No,3.0,Yes
+WH0124,Woodland Hospital,50,Female,General Medicine,Emergency,Moderate,10,65.0,2,4,62546.16,Private,Routine,No,4.0,Yes
+WH0125,Woodland Hospital,47,Female,Emergency,Emergency,Low,3,68.0,2,2,16741.55,Employer,Routine,No,4.0,No
+WH0126,Woodland Hospital,47,Female,Emergency,Scheduled,High,9,66.0,3,10,70408.43,Government,Further Care,No,3.0,No
+WH0127,Woodland Hospital,42,Female,Neurology,Emergency,High,8,36.0,1,8,81570.49,,Routine,Yes,4.0,Yes
+WH0128,Woodland Hospital,66,Female,Emergency,Scheduled,Moderate,3,56.0,3,6,33998.34,Employer,Routine,No,5.0,Yes
+WH0129,Woodland Hospital,48,Male,General Medicine,Scheduled,Moderate,4,51.0,1,9,40153.41,Self-pay,Routine,Yes,3.0,Yes
+WH0130,Woodland Hospital,22,Male,Cardiology,Scheduled,Low,2,76.0,0,7,28433.0,Self-pay,Routine,No,3.0,Yes
+WH0131,Woodland Hospital,91,Female, General Medicine ,Emergency,High,6,79.0,1,4,57932.47,Private,Routine,No,3.0,Yes
+WH0132,Woodland Hospital,14,Male,Cardiology,Scheduled,Moderate,4,58.0,0,5,44902.36,Private,Routine,No,4.0,Yes
+WH0133,Woodland Hospital,46,Female,General Medicine,Emergency,High,6,26.0,3,2,57249.32,Self-pay,Routine,No,4.0,Yes
+WH0134,Woodland Hospital,35,Male,General Medicine,Emergency,Low,3,27.0,1,2,23408.99,Government,Further Care,No,5.0,Yes
+WH0135,Woodland Hospital,77,Male,General Medicine,Scheduled,Low,3,38.0,0,2,32157.85,Government,Routine,No,4.0,Yes
+WH0136,Woodland Hospital,24,Male,General Medicine,Emergency,Low,2,53.0,1,2,23455.95,Employer,Routine,No,3.0,Yes
+WH0137,Woodland Hospital,37,Male,Emergency,Emergency,High,4,65.0,0,5,45668.29,Government,Routine,No,3.0,Yes
+WH0138,Woodland Hospital,29,Female,Cardiology,Emergency,Moderate,3,61.0,2,7,50384.85,Employer,Routine,Yes,,Yes
+WH0139,Woodland Hospital,25,Female,Orthopedics,Scheduled,Low,1,26.0,2,0,25522.59,Self-pay,Routine,No,4.0,Yes
+WH0140,Woodland Hospital,32,Male,Orthopedics,Emergency,High,7,43.0,1,8,70880.16,Private,Routine,No,3.0,Yes
+WH0141,Woodland Hospital,54,Female,General Medicine,Scheduled,Low,1,27.0,3,0,19909.13,Self-pay,Routine,Yes,4.0,Yes
+WH0142,Woodland Hospital,46,Female,Orthopedics,Scheduled,High,5,39.0,2,9,67703.56,Government,Routine,No,3.0,Yes
+WH0143,Woodland Hospital,66,Female,Pediatrics,Emergency,High,6,46.0,1,11,62174.93,Self-pay,Routine,No,5.0,Yes
+WH0144,Woodland Hospital,56,Male,Pediatrics,Emergency,High,9,64.0,0,5,67639.56,Self-pay,Routine,No,3.0,Yes
+WH0145,Woodland Hospital,40,Male, Cardiology ,Emergency,High,5,57.0,1,8,66845.26,Private,Routine,No,5.0,Yes
+WH0146,Woodland Hospital,66,Male,Orthopedics,Emergency,Moderate,4,89.0,2,1,32759.57,Private,Routine,Yes,3.0,Yes
+WH0147,Woodland Hospital,92,Female,Emergency,Scheduled,Low,3,31.0,6,3,12889.19,Employer,Routine,No,5.0,Yes
+WH0148,Woodland Hospital,28,Male,Orthopedics,Emergency,High,5,56.0,1,3,56638.5,Self-pay,Routine,No,3.0,No
+WH0149,Woodland Hospital,31,Male,Pediatrics,Emergency,Moderate,7,54.0,2,3,43694.4,Government,Routine,Yes,5.0,Yes
+WH0150,Woodland Hospital,20,Male,Neurology,Scheduled,Low,2,44.0,3,2,27380.4,Government,Routine,Yes,3.0,Yes
+WH0151,Woodland Hospital,9,Male,Neurology,Scheduled,Moderate,3,38.0,3,6,48685.04,Government,Routine,No,3.0,No
+WH0152,Woodland Hospital,47,Female,General Medicine,Emergency,Moderate,7,58.0,3,4,51287.2,Private,Routine,No,3.0,Yes
+WH0153,Woodland Hospital,26,Male,Emergency,Scheduled,Moderate,4,40.0,2,3,27336.88,Private,Routine,No,3.0,Yes
+WH0154,Woodland Hospital,25,Male,Pediatrics,Emergency,Low,2,90.0,3,3,23995.92,Self-pay,Routine,No,3.0,Yes
+WH0155,Woodland Hospital,14,Male,Cardiology,Emergency,Moderate,5,60.0,2,6,55527.01,Employer,Routine,No,3.0,Yes
+WH0156,Woodland Hospital,42,Male,Pediatrics,Emergency,Low,2,69.0,1,3,20653.2,Private,Routine,Yes,3.0,Yes
+WH0157,Woodland Hospital,35,Male,Orthopedics,Scheduled,Low,1,25.0,3,2,27117.18,Private,Routine,No,5.0,No
+WH0158,Woodland Hospital,35,Female,Emergency,Scheduled,Moderate,2,49.0,0,4,25937.39,Government,Routine,No,4.0,Yes
+WH0159,Woodland Hospital,46,Female,Orthopedics,Emergency,High,7,64.0,2,2,65147.46,Private,Routine,No,,Yes
+WH0160,Woodland Hospital,39,Male,Neurology,Scheduled,Low,1,18.0,1,1,22415.24,Employer,Routine,No,5.0,No
+WH0161,Woodland Hospital,42,Female,Emergency,Scheduled,Moderate,2,5.0,4,1,28111.91,Private,Routine,No,4.0,Yes
+WH0162,Woodland Hospital,67,Female,Orthopedics,Emergency,Low,2,58.0,5,1,22713.09,Self-pay,Routine,No,4.0,Yes
+WH0163,Woodland Hospital,49,Female,Emergency,Scheduled,Low,3,57.0,0,0,22406.01,Private,Routine,No,3.0,Yes
+WH0164,Woodland Hospital,50,Female,Neurology,Emergency,Moderate,5,26.0,0,3,48973.55,Employer,Routine,No,3.0,Yes
+WH0165,Woodland Hospital,35,Male,Neurology,Scheduled,Moderate,3,67.0,1,3,43134.32,Private,Routine,No,3.0,Yes
+WH0166,Woodland Hospital,39,Male,Cardiology,Emergency,Low,4,53.0,3,5,37491.69,Private,Routine,No,4.0,Yes
+WH0167,Woodland Hospital,40,Male,Emergency,Scheduled,Moderate,8,39.0,2,3,44359.08,Private,Routine,No,3.0,Yes
+WH0168,Woodland Hospital,67,Male,Emergency,Scheduled,Low,2,27.0,0,1,12207.33,Private,Routine,No,5.0,Yes
+WH0169,Woodland Hospital,61,Male,Orthopedics,Scheduled,High,8,48.0,1,9,74128.36,Government,Routine,Yes,2.0,Yes
+WH0170,Woodland Hospital,81,Male,Orthopedics,Scheduled,Moderate,6,42.0,2,6,46493.96,Private,Routine,Yes,4.0,Yes
+WH0171,Woodland Hospital,51,Other,General Medicine,Emergency,High,7,28.0,0,7,68130.8,Private,Further Care,No,5.0,Yes
+WH0172,Woodland Hospital,81,Female,Neurology,Emergency,High,7,60.0,1,7,59257.55,Private,Routine,Yes,4.0,Yes
+WH0173,Woodland Hospital,34,Male,Neurology,Emergency,Moderate,6,71.0,3,4,55834.25,Self-pay,Routine,No,3.0,Yes
+WH0174,Woodland Hospital,41,Male,General Medicine,Emergency,Low,3,51.0,1,1,25454.7,Government,Routine,No,3.0,Yes
+WH0175,Woodland Hospital,80,Female,General Medicine,Scheduled,Moderate,4,43.0,2,4,39291.87,Private,Routine,No,4.0,No
+WH0176,Woodland Hospital,57,Female,Cardiology,Emergency,Moderate,7,63.0,3,4,53492.17,Government,Routine,No,4.0,Yes
+WH0177,Woodland Hospital,45,Male,General Medicine,Emergency,High,6,73.0,1,6,56397.62,Government,Routine,No,3.0,Yes
+WH0178,Woodland Hospital,29,Other,Emergency,Emergency,Low,2,49.0,0,1,19569.66,Government,Routine,No,4.0,No
+WH0179,Woodland Hospital,3,Male,Orthopedics,Emergency,Moderate,4,33.0,0,5,51627.16,Employer,Routine,No,4.0,Yes
+WH0180,Woodland Hospital,72,Female,Pediatrics,Emergency,High,6,45.0,0,4,54387.9,Government,Further Care,No,4.0,Yes
+WH0181,Woodland Hospital,16,Female,Cardiology,Scheduled,Moderate,2,28.0,2,5,41474.07,Private,Routine,No,4.0,No
+WH0182,Woodland Hospital,59,Female,Emergency,Emergency,Moderate,3,33.0,3,7,33972.88,Self-pay,Routine,Yes,3.0,Yes
+WH0183,Woodland Hospital,88,Female,Orthopedics,Emergency,High,8,32.0,1,9,72056.46,Government,Routine,Yes,3.0,Yes
+WH0184,Woodland Hospital,22,Male,General Medicine,Scheduled,Low,2,19.0,0,3,21174.34,Private,Routine,No,3.0,Yes
+WH0185,Woodland Hospital,15,Female,Neurology,Scheduled,Moderate,5,42.0,0,1,48855.17,Self-pay,Routine,No,4.0,Yes
+WH0186,Woodland Hospital,31,Male,General Medicine,Emergency,Moderate,4,63.0,3,2,41669.81,Private,Routine,No,3.0,Yes
+WH0187,Woodland Hospital,27,Male,Pediatrics,Scheduled,Moderate,5,34.0,1,3,34976.28,Employer,Routine,No,4.0,No
+WH0188,Woodland Hospital,49,Female,Orthopedics,Scheduled,Moderate,2,25.0,1,3,29056.89,Employer,Routine,No,3.0,Yes
+WH0189,Woodland Hospital,55,Male,General Medicine,Emergency,Moderate,4,58.0,3,9,46440.28,Private,Routine,No,4.0,No
+WH0190,Woodland Hospital,1,Male,General Medicine,Emergency,Moderate,4,43.0,2,3,42933.51,Private,Routine,No,4.0,Yes
+WH0191,Woodland Hospital,46,Female,Pediatrics,Emergency,Moderate,7,53.0,0,2,53767.1,Self-pay,Routine,Yes,4.0,Yes
+WH0192,Woodland Hospital,45,Female,Emergency,Scheduled,High,5,41.0,1,2,39880.18,Government,Further Care,Yes,4.0,No
+WH0193,Woodland Hospital,56,Female,General Medicine,Emergency,Low,1,51.0,2,2,14100.24,Government,Routine,No,5.0,No
+WH0194,Woodland Hospital,52,Female,Orthopedics,Emergency,High,6,78.0,1,2,59365.01,Self-pay,Routine,No,3.0,Yes
+WH0195,Woodland Hospital,57,Female,Orthopedics,Scheduled,Moderate,2,32.0,2,4,35467.36,Government,Routine,No,4.0,Yes
+WH0196,Woodland Hospital,59,Female,Neurology,Emergency,Moderate,3,54.0,0,6,51005.94,Employer,Further Care,No,5.0,Yes
+WH0197,Woodland Hospital,50,Female,General Medicine,Emergency,Moderate,6,65.0,2,3,51209.6,Government,Routine,No,3.0,Yes
+WH0198,Woodland Hospital,24,Male,Pediatrics,Emergency,Moderate,6,55.0,1,2,51614.38,Government,Routine,No,4.0,Yes
+WH0199,Woodland Hospital,21,Male,Cardiology,Scheduled,Low,6,40.0,3,2,36003.76,Government,Routine,No,3.0,No
+WH0200,Woodland Hospital,51,Male,General Medicine,Emergency,Moderate,4,25.0,1,6,39607.01,Self-pay,Routine,No,5.0,Yes
+WH0201,Woodland Hospital,29,Male,Emergency,Emergency,Low,6,34.0,2,3,40386.34,Private,Routine,No,4.0,No
+WH0202,Woodland Hospital,57,Female,Orthopedics,Emergency,High,6,58.0,3,7,64485.5,Private,Further Care,No,3.0,Yes
+WH0203,Woodland Hospital,46,Male,Emergency,Scheduled,Moderate,3,,1,2,22033.62,Private,Routine,Yes,3.0,Yes
+WH0204,Woodland Hospital,2,Female,Cardiology,Emergency,Low,2,50.0,1,5,34593.61,Government,Routine,No,3.0,Yes
+WH0205,Woodland Hospital,26,Male,General Medicine,Emergency,Moderate,4,60.0,0,3,41259.25,Private,Routine,No,4.0,Yes
+WH0206,Woodland Hospital,30,Male,Orthopedics,Emergency,Moderate,11,36.0,1,6,78962.62,Government,Routine,Yes,4.0,Yes
+WH0207,Woodland Hospital,53,Female,Pediatrics,Scheduled,Moderate,2,53.0,0,6,31885.75,Government,Routine,No,3.0,Yes
+WH0208,Woodland Hospital,51,Male,Cardiology,Emergency,Moderate,5,68.0,0,3,51355.82,Private,Routine,No,4.0,Yes
+WH0209,Woodland Hospital,38,Female,Emergency,Emergency,Moderate,6,46.0,1,3,44738.33,Government,Routine,Yes,4.0,Yes
+WH0210,Woodland Hospital,44,Male,General Medicine,Scheduled,Low,1,5.0,1,2,15325.36,Government,Routine,No,5.0,Yes
+WH0211,Woodland Hospital,57,Male,Neurology,Emergency,Moderate,4,70.0,2,5,51644.57,Government,Routine,Yes,3.0,Yes
+WH0212,Woodland Hospital,39,Male,Cardiology,Scheduled,Low,1,36.0,0,4,28065.57,Private,Routine,No,4.0,No
+WH0213,Woodland Hospital,38,Female,General Medicine,Emergency,Low,2,31.0,1,1,13508.24,Self-pay,Routine,No,3.0,No
+WH0214,Woodland Hospital,21,Male,Pediatrics,Scheduled,Moderate,9,28.0,3,3,55944.56,Private,Routine,No,5.0,Yes
+WH0215,Woodland Hospital,67,Female,Neurology,Scheduled,Moderate,6,24.0,4,6,55823.55,Self-pay,Routine,Yes,5.0,Yes
+WH0216,Woodland Hospital,34,Female,Orthopedics,Scheduled,Low,1,22.0,3,1,22980.91,Self-pay,Routine,Yes,3.0,Yes
+WH0217,Woodland Hospital,45,Female,Pediatrics,Scheduled,Moderate,5,42.0,2,6,43005.49,Private,Routine,Yes,3.0,Yes
+WH0218,Woodland Hospital,58,Male,Neurology,Scheduled,High,6,34.0,2,5,59726.37,Employer,Routine,No,4.0,Yes
+WH0219,Woodland Hospital,5,Female,Emergency,Scheduled,Moderate,4,16.0,1,0,29504.31,Private,Routine,No,3.0,Yes
+WH0220,Woodland Hospital,24,Male,Neurology,Emergency,Low,3,61.0,1,1,29172.49,Private,Routine,No,5.0,Yes
+WH0221,Woodland Hospital,16,Male,Orthopedics,Scheduled,Moderate,3,22.0,1,6,48652.59,Self-pay,Routine,No,4.0,Yes
+WH0222,Woodland Hospital,51,Female,Emergency,Emergency,High,6,56.0,1,6,54687.0,Self-pay,Further Care,Yes,3.0,No
+WH0223,Woodland Hospital,29,Male,Orthopedics,Scheduled,High,5,47.0,0,8,60572.7,Government,Routine,No,4.0,Yes
+WH0224,Woodland Hospital,38,Female,Pediatrics,Scheduled,Low,1,52.0,0,2,17364.23,Self-pay,Routine,No,5.0,Yes
+WH0225,Woodland Hospital,35,Female,General Medicine,Scheduled,Low,1,38.0,0,0,17230.18,Self-pay,Routine,No,4.0,Yes
+WH0226,Woodland Hospital,72,Male,Cardiology,Emergency,Moderate,5,82.0,1,4,54983.71,Private,Routine,No,3.0,Yes
+WH0227,Woodland Hospital,0,Male,General Medicine,Scheduled,Moderate,2,40.0,4,1,41358.99,Private,Routine,No,3.0,No
+WH0228,Woodland Hospital,27,Male,Orthopedics,Emergency,Moderate,4,58.0,2,2,40539.34,Self-pay,Routine,Yes,3.0,Yes
+WH0229,Woodland Hospital,30,Female,Neurology,Emergency,Moderate,4,59.0,1,6,40357.11,Private,Routine,No,5.0,No
+WH0230,Woodland Hospital,25,Male,Pediatrics,Emergency,High,4,69.0,2,10,48657.19,Self-pay,Routine,No,5.0,Yes
+WH0231,Woodland Hospital,28,Female,Cardiology,Scheduled,Moderate,3,38.0,0,8,47421.27,Employer,Further Care,No,3.0,Yes
+WH0232,Woodland Hospital,74,Female,Neurology,Emergency,Low,3,45.0,3,4,31665.39,Government,Routine,No,3.0,Yes
+WH0233,Woodland Hospital,25,Male,Orthopedics,Scheduled,Moderate,4,22.0,0,4,51389.0,Government,Routine,No,4.0,Yes
+WH0234,Woodland Hospital,27,Male,Cardiology,Scheduled,Low,1,20.0,0,3,28349.77,Employer,Routine,No,4.0,Yes
+WH0235,Woodland Hospital,29,Female,Cardiology,Scheduled,Moderate,2,46.0,2,5,39994.26,Employer,Routine,No,3.0,Yes
+WH0236,Woodland Hospital,43,Female,Emergency,Emergency,Low,3,21.0,1,0,18453.27,Employer,Routine,No,5.0,Yes
+WH0237,Woodland Hospital,72,Female,Orthopedics,Scheduled,Low,2,29.0,1,1,23366.98,Employer,Routine,No,4.0,Yes
+WH0238,Woodland Hospital,42,Male,Cardiology,Emergency,Low,3,49.0,2,3,41131.36,Private,Routine,No,4.0,Yes
+WH0239,Woodland Hospital,79,Male,Neurology,Emergency,Low,2,38.0,3,2,26419.64,Private,Routine,No,4.0,Yes
+WH0240,Woodland Hospital,60,Female,General Medicine,Scheduled,Moderate,2,20.0,3,2,24831.38,Private,Routine,No,3.0,No
+WH0241,Woodland Hospital,41,Female,Cardiology,Scheduled,Moderate,4,52.0,2,0,50858.51,Employer,Routine,No,3.0,Yes
+WH0242,Woodland Hospital,14,Female,Neurology,Scheduled,Low,1,21.0,3,3,26913.64,,Routine,No,3.0,Yes
+WH0243,Woodland Hospital,29,Male,General Medicine,Scheduled,Moderate,3,19.0,1,4,36577.37,Government,Routine,No,5.0,Yes
+WH0244,Woodland Hospital,43,Male,Emergency,Scheduled,Low,5,55.0,3,1,28126.39,Self-pay,Routine,Yes,5.0,Yes
+WH0245,Woodland Hospital,48,Male,General Medicine,Scheduled,Moderate,2,42.0,3,3,30567.86,Government,Routine,No,4.0,Yes
+WH0246,Woodland Hospital,26,Male,Emergency,Scheduled,Moderate,4,55.0,3,6,38498.72,Self-pay,Routine,No,3.0,No
+WH0247,Woodland Hospital,50,Female,General Medicine,Emergency,Moderate,3,74.0,0,7,36965.23,Employer,Routine,No,4.0,Yes
+WH0248,Woodland Hospital,56,Male,Emergency,Emergency,Low,4,52.0,1,1,27365.18,Government,Routine,Yes,4.0,Yes
+WH0249,Woodland Hospital,27,Female,Orthopedics,Scheduled,Moderate,4,44.0,1,3,51313.24,Employer,Routine,No,3.0,Yes
+WH0250,Woodland Hospital,55,Male,Orthopedics,Scheduled,Moderate,2,50.0,0,3,36857.19,Self-pay,Routine,No,4.0,Yes
+WH0251,Woodland Hospital,58,Female,General Medicine,Scheduled,Moderate,5,17.0,0,5,53955.43,Private,Routine,No,5.0,Yes
+WH0252,Woodland Hospital,27,Female,Cardiology,Scheduled,Low,1,19.0,2,3,25397.3,Government,Routine,No,5.0,No
+WH0253,Woodland Hospital,46,Female,Pediatrics,Scheduled,Moderate,9,37.0,1,5,58856.85,Government,Routine,No,3.0,Yes
+WH0254,Woodland Hospital,36,Male,Orthopedics,Emergency,Moderate,3,30.0,0,6,45807.55,Employer,Routine,No,4.0,Yes
+WH0255,Woodland Hospital,28,Female,Cardiology,Scheduled,Moderate,4,30.0,1,7,52047.3,Private,Routine,Yes,4.0,No
+WH0256,Woodland Hospital,73,Male,Emergency,Emergency,Moderate,6,51.0,2,7,50673.06,Self-pay,Routine,Yes,3.0,Yes
+WH0257,Woodland Hospital,47,Male,Orthopedics,Emergency,Low,5,45.0,2,3,35498.81,Private,Routine,No,5.0,No
+WH0258,Woodland Hospital,41,Female,General Medicine,Emergency,Low,4,72.0,2,3,29630.33,Government,Routine,No,4.0,No
+WH0259,Woodland Hospital,0,Male,Orthopedics,Scheduled,Low,2,49.0,1,4,22979.53,Private,Routine,Yes,4.0,Yes
+WH0260,Woodland Hospital,15,Male,General Medicine,Emergency,High,7,70.0,0,6,65143.77,Government,Further Care,No,3.0,Yes
+WH0261,Woodland Hospital,81,Female,Emergency,Emergency,High,10,36.0,1,3,70269.49,Private,Routine,No,2.0,Yes
+WH0262,Woodland Hospital,29,Male,Orthopedics,Emergency,Moderate,9,48.0,0,3,67896.76,Private,Routine,Yes,4.0,Yes
+WH0263,Woodland Hospital,43,Female,Orthopedics,Emergency,Low,2,62.0,1,2,29435.25,Government,Routine,No,3.0,Yes
+WH0264,Woodland Hospital,48,Male,Emergency,Scheduled,Moderate,3,54.0,4,6,33189.53,Employer,Routine,No,3.0,Yes
+WH0265,Woodland Hospital,55,Female,Emergency,Scheduled,Moderate,2,36.0,3,2,22584.96,Employer,Routine,No,3.0,Yes
+WH0266,Woodland Hospital,13,Female,Neurology,Scheduled,High,4,18.0,2,8,57549.85,Employer,Routine,No,3.0,Yes
+WH0267,Woodland Hospital,44,Female,Emergency,Emergency,Low,2,56.0,0,1,17802.11,Government,Routine,No,4.0,No
+WH0268,Woodland Hospital,52,Female,Pediatrics,Scheduled,Low,2,18.0,3,4,21280.67,Private,Routine,No,5.0,Yes
+WH0269,Woodland Hospital,55,Male,General Medicine,Emergency,Low,2,52.0,1,2,20132.89,Self-pay,Routine,No,4.0,Yes
+WH0270,Woodland Hospital,55,Female,Emergency,Scheduled,Low,1,6.0,0,2,14521.75,Private,Routine,No,4.0,Yes
+WH0271,Woodland Hospital,68,Female,General Medicine,Emergency,Low,5,60.0,1,2,28660.28,Private,Routine,Yes,4.0,Yes
+WH0272,Woodland Hospital,34,Male,Emergency,Emergency,Low,2,54.0,2,3,17201.42,Self-pay,Routine,No,4.0,No
+WH0273,Woodland Hospital,67,Female,Orthopedics,Scheduled,High,5,42.0,1,3,55774.57,Private,Routine,No,3.0,Yes
+WH0274,Woodland Hospital,56,Female,Orthopedics,Scheduled,Moderate,4,71.0,3,3,40736.89,Government,Routine,No,4.0,Yes
+WH0275,Woodland Hospital,36,Female,Cardiology,Emergency,High,7,57.0,2,4,64800.72,Private,Routine,No,3.0,No
+WH0276,Woodland Hospital,19,Male,Cardiology,Scheduled,Moderate,4,27.0,2,5,49047.89,Government,Routine,No,4.0,No
+WH0277,Woodland Hospital,46,Male,Orthopedics,Emergency,High,6,61.0,1,5,63619.87,,Routine,No,4.0,Yes
+WH0278,Woodland Hospital,58,Male,Emergency,Emergency,Low,1,66.0,1,3,16373.15,Government,Routine,No,3.0,Yes
+WH0279,Woodland Hospital,21,Female,Neurology,Emergency,High,7,72.0,2,7,80303.78,Government,Routine,No,5.0,Yes
+WH0280,Woodland Hospital,72,Male,Neurology,Scheduled,High,4,65.0,1,4,51237.87,Private,Routine,Yes,2.0,Yes
+WH0281,Woodland Hospital,32,Female,Cardiology,Emergency,High,7,62.0,1,9,72214.28,Government,Routine,No,3.0,Yes
+WH0282,Woodland Hospital,58,Male,General Medicine,Emergency,High,10,12.0,0,2,80560.9,Government,Further Care,Yes,5.0,Yes
+WH0283,Woodland Hospital,48,Female,Emergency,Emergency,Low,4,38.0,1,1,18300.78,Employer,Routine,No,4.0,Yes
+WH0284,Woodland Hospital,38,Male,Orthopedics,Emergency,Moderate,3,47.0,1,3,46843.46,Self-pay,Routine,No,4.0,Yes
+WH0285,Woodland Hospital,38,Male,Cardiology,Emergency,Moderate,3,74.0,1,4,48972.95,Private,Routine,No,3.0,Yes
+WH0286,Woodland Hospital,22,Male,Orthopedics,Emergency,High,6,69.0,1,10,70091.68,Government,Routine,No,4.0,Yes
+WH0287,Woodland Hospital,37,Female,Pediatrics,Emergency,Moderate,4,67.0,5,2,38316.44,Self-pay,Further Care,No,2.0,Yes
+WH0288,Woodland Hospital,56,Female,Orthopedics,Scheduled,Moderate,6,29.0,1,5,63306.5,Employer,Routine,Yes,4.0,Yes
+WH0289,Woodland Hospital,61,Male,Neurology,Emergency,Moderate,5,42.0,1,2,43942.01,Private,Routine,No,4.0,Yes
+WH0290,Woodland Hospital,50,Female,Cardiology,Emergency,Low,2,45.0,1,3,34632.1,Self-pay,Routine,No,4.0,Yes
+WH0291,Woodland Hospital,43,Male,Orthopedics,Emergency,Moderate,4,71.0,4,3,50632.79,Self-pay,Routine,No,5.0,Yes
+WH0292,Woodland Hospital,43,Male,Orthopedics,Emergency,Low,4,27.0,0,4,37379.63,Government,Routine,No,5.0,Yes
+WH0293,Woodland Hospital,32,Female,General Medicine,Scheduled,High,6,37.0,1,4,54980.99,Self-pay,Routine,Yes,3.0,Yes
+WH0294,Woodland Hospital,34,Female,Emergency,Scheduled,Low,1,22.0,1,3,19205.1,Private,Routine,No,4.0,No
+WH0295,Woodland Hospital,21,Male,Orthopedics,Scheduled,High,5,73.0,1,7,63919.09,Private,Routine,No,3.0,Yes
+WH0296,Woodland Hospital,27,Female,General Medicine,Emergency,High,5,57.0,1,3,55492.95,Government,Further Care,No,3.0,Yes
+WH0297,Woodland Hospital,29,Male,General Medicine,Emergency,Low,2,64.0,0,3,18657.51,Government,Routine,No,3.0,No
+WH0298,Woodland Hospital,3,Female,General Medicine,Scheduled,Low,1,63.0,2,5,26409.51,Private,Routine,No,3.0,Yes
+WH0299,Woodland Hospital,15,Female,Orthopedics,Emergency,Moderate,5,39.0,3,1,41798.81,Self-pay,Routine,No,3.0,Yes
+WH0300,Woodland Hospital,59,Female,Emergency,Emergency,Moderate,5,61.0,3,4,38263.99,Private,Routine,No,4.0,Yes
+WH0301,Woodland Hospital,1,Female,Cardiology,Emergency,Low,8,29.0,0,3,50622.91,Self-pay,Routine,Yes,5.0,No
+WH0302,Woodland Hospital,25,Male,Cardiology,Scheduled,Low,4,20.0,0,2,38281.37,Private,Routine,No,3.0,Yes
+WH0303,Woodland Hospital,42,Male,General Medicine,Scheduled,Moderate,4,5.0,0,4,45265.63,Employer,Routine,No,4.0,Yes
+WH0304,Woodland Hospital,33,Male,Orthopedics,Scheduled,High,11,30.0,3,7,84437.93,Private,Routine,No,4.0,Yes
+WH0305,Woodland Hospital,60,Male,Orthopedics,Scheduled,Low,1,47.0,4,2,22703.28,Private,Routine,No,5.0,No
+WH0306,Woodland Hospital,61,Female,Cardiology,Scheduled,Moderate,2,21.0,2,6,44405.4,Government,Routine,Yes,4.0,Yes
+WH0307,Woodland Hospital,21,Male,Emergency,Emergency,Moderate,3,50.0,2,2,38873.18,Government,Routine,No,4.0,No
+WH0308,Woodland Hospital,43,Male,Pediatrics,Scheduled,High,5,53.0,2,4,56621.99,Private,Routine,Yes,4.0,Yes
+WH0309,Woodland Hospital,10,Male,Pediatrics,Emergency,High,6,47.0,1,5,50064.95,Self-pay,Routine,Yes,3.0,No
+WH0310,Woodland Hospital,44,Male,Orthopedics,Emergency,Moderate,5,73.0,1,5,52125.81,Employer,Routine,No,4.0,No
+WH0311,Woodland Hospital,3,Male,Orthopedics,Scheduled,Moderate,4,58.0,0,12,61623.3,Government,Routine,No,3.0,Yes
+WH0312,Woodland Hospital,20,Male,Emergency,Emergency,Moderate,5,66.0,4,4,38433.27,Private,Routine,Yes,3.0,Yes
+WH0313,Woodland Hospital,35,Female,Cardiology,Scheduled,Moderate,2,39.0,2,3,35771.61,Government,Routine,No,3.0,Yes
+WH0314,Woodland Hospital,14,Male,Orthopedics,Emergency,Low,2,23.0,2,2,29464.32,Private,Routine,No,4.0,No
+WH0315,Woodland Hospital,73,Female,General Medicine,Scheduled,Low,4,55.0,4,3,28041.83,Private,Routine,No,3.0,Yes
+WH0316,Woodland Hospital,49,Male,General Medicine,Emergency,Moderate,9,45.0,2,6,62946.49,Self-pay,Routine,No,4.0,Yes
+WH0317,Woodland Hospital,45,Male,Orthopedics,Emergency,Moderate,4,37.0,1,3,40903.44,Private,Routine,No,4.0,Yes
+WH0318,Woodland Hospital,49,Male,Neurology,Emergency,High,5,29.0,1,7,60566.22,Government,Routine,Yes,4.0,Yes
+WH0319,Woodland Hospital,56,Other,General Medicine,Emergency,Low,2,62.0,4,0,21240.04,Government,Routine,No,3.0,No
+WH0320,Woodland Hospital,1,Female,Cardiology,Scheduled,High,6,57.0,2,5,61391.25,Self-pay,Routine,No,2.0,No
+WH0321,Woodland Hospital,64,Female,General Medicine,Emergency,Moderate,3,45.0,2,4,36284.04,Private,Routine,No,4.0,Yes
+WH0322,Woodland Hospital,44,Female,Orthopedics,Emergency,Moderate,7,68.0,0,4,59861.36,Self-pay,Routine,No,3.0,No
+WH0323,Woodland Hospital,64,Female,Pediatrics,Scheduled,High,4,,0,6,52928.21,Private,Routine,No,3.0,Yes
+WH0324,Woodland Hospital,60,Female,Emergency,Emergency,Moderate,3,36.0,0,4,37048.18,Self-pay,Routine,No,3.0,No
+WH0325,Woodland Hospital,55,Male,Emergency,Scheduled,Moderate,2,51.0,4,3,28686.29,Private,Routine,No,5.0,Yes
+WH0326,Woodland Hospital,54,Male,Orthopedics,Emergency,Low,1,61.0,4,1,23613.64,Self-pay,Routine,No,4.0,Yes
+WH0327,Woodland Hospital,35,Female,General Medicine,Scheduled,Low,3,32.0,1,3,27923.11,Self-pay,Routine,No,4.0,No
+WH0328,Woodland Hospital,68,Female,General Medicine,Scheduled,Moderate,5,63.0,4,3,43478.75,Private,Routine,No,4.0,Yes
+WH0329,Woodland Hospital,18,Female,Cardiology,Scheduled,Moderate,8,43.0,0,7,74191.2,Self-pay,Further Care,No,3.0,No
+WH0330,Woodland Hospital,22,Female,Pediatrics,Emergency,High,8,66.0,1,11,67276.62,Private,Routine,No,2.0,Yes
+WH0331,Woodland Hospital,28,Male, General Medicine ,Scheduled,Low,2,33.0,2,1,14275.33,Self-pay,Routine,No,2.0,Yes
+WH0332,Woodland Hospital,64,Other,General Medicine,Emergency,Low,5,43.0,5,3,31464.13,Private,Routine,No,4.0,Yes
+WH0333,Woodland Hospital,20,Female,Emergency,Emergency,Low,1,77.0,0,0,12668.86,Employer,Routine,No,4.0,Yes
+WH0334,Woodland Hospital,38,Female,Pediatrics,Emergency,Low,3,32.0,2,5,24771.52,Employer,Routine,No,3.0,Yes
+WH0335,Woodland Hospital,24,Female,Emergency,Scheduled,Moderate,2,28.0,1,2,29614.22,Self-pay,Routine,No,3.0,Yes
+WH0336,Woodland Hospital,57,Male,General Medicine,Emergency,Low,3,28.0,0,0,26739.4,Government,Routine,No,4.0,Yes
+WH0337,Woodland Hospital,55,Male,Orthopedics,Scheduled,Moderate,2,63.0,0,1,32112.29,Self-pay,Routine,No,3.0,Yes
+WH0338,Woodland Hospital,58,Female,Neurology,Scheduled,Low,1,22.0,1,0,20196.5,Private,Routine,No,4.0,No
+WH0339,Woodland Hospital,14,Female,Cardiology,Emergency,Moderate,3,55.0,1,5,47540.39,Government,Routine,No,,Yes
+WH0340,Woodland Hospital,50,Female,Pediatrics,Emergency,Moderate,6,50.0,0,4,39644.79,Government,Routine,Yes,4.0,Yes
+WH0341,Woodland Hospital,56,Male,Orthopedics,Emergency,High,6,45.0,1,7,57472.79,Employer,Routine,No,2.0,No
+WH0342,Woodland Hospital,51,Male,Cardiology,Emergency,Moderate,7,55.0,4,6,60740.55,Private,Routine,No,4.0,Yes
+WH0343,Woodland Hospital,59,Male,Emergency,Scheduled,High,4,42.0,2,5,45021.02,Employer,Routine,No,3.0,Yes
+WH0344,Woodland Hospital,1,Female,Emergency,Emergency,Moderate,7,50.0,2,3,54902.66,Private,Routine,No,4.0,Yes
+WH0345,Woodland Hospital,31,Male,General Medicine,Scheduled,High,5,54.0,3,3,46147.66,Government,Routine,No,4.0,Yes
+WH0346,Woodland Hospital,69,Male,Pediatrics,Emergency,High,6,23.0,0,5,49413.78,Private,Routine,Yes,4.0,Yes
+WH0347,Woodland Hospital,16,Female,Emergency,Scheduled,Moderate,4,38.0,2,3,40283.39,Employer,Routine,No,4.0,No
+WH0348,Woodland Hospital,68,Female,Pediatrics,Emergency,High,5,57.0,1,7,53150.41,Self-pay,Routine,No,3.0,Yes
+WH0349,Woodland Hospital,54,Male,Emergency,Scheduled,High,5,38.0,2,7,56125.58,Self-pay,Further Care,No,4.0,Yes
+WH0350,Woodland Hospital,30,Male,Neurology,Emergency,Moderate,5,49.0,0,9,56287.34,Employer,Routine,No,3.0,No
+WH0351,Woodland Hospital,28,Female,Pediatrics,Scheduled,Low,3,13.0,2,2,27776.68,Government,Routine,No,5.0,No
+WH0352,Woodland Hospital,60,Male,Cardiology,Emergency,Low,2,45.0,1,5,31564.51,Government,Routine,No,4.0,No
+WH0353,Woodland Hospital,48,Male,Orthopedics,Emergency,Moderate,3,57.0,1,5,43784.32,Employer,Routine,No,5.0,Yes
+WH0354,Woodland Hospital,52,Female,General Medicine,Emergency,Low,2,58.0,1,3,26538.67,Self-pay,Routine,No,4.0,Yes
+WH0355,Woodland Hospital,80,Male,Emergency,Scheduled,Low,3,33.0,1,2,22706.63,Private,Routine,No,4.0,Yes
+WH0356,Woodland Hospital,31,Female,Cardiology,Scheduled,High,7,37.0,2,8,74084.47,Private,Routine,No,3.0,Yes
+WH0357,Woodland Hospital,30,Male,Cardiology,Emergency,Moderate,6,60.0,0,3,55167.06,Self-pay,Routine,No,3.0,Yes
+WH0358,Woodland Hospital,35,Male,General Medicine,Scheduled,High,8,42.0,2,7,69073.51,Employer,Further Care,Yes,3.0,Yes
+WH0359,Woodland Hospital,56,Female,Orthopedics,Emergency,Moderate,3,30.0,1,4,31282.35,Employer,Routine,No,3.0,Yes
+WH0360,Woodland Hospital,50,Male,General Medicine,Emergency,Moderate,6,70.0,1,3,49387.15,Government,Routine,No,4.0,No
+WH0361,Woodland Hospital,38,Male,Cardiology,Scheduled,High,6,41.0,1,5,64084.61,Government,Routine,No,4.0,Yes
+WH0362,Woodland Hospital,2,Male,Orthopedics,Emergency,Low,1,38.0,1,2,20968.85,Government,Routine,No,4.0,No
+WH0363,Woodland Hospital,55,Male,Pediatrics,Scheduled,Low,1,33.0,1,1,11564.75,Private,Routine,No,4.0,Yes
+WH0364,Woodland Hospital,73,Female,Emergency,Scheduled,Moderate,3,39.0,1,3,34097.34,Self-pay,Routine,Yes,4.0,Yes
+WH0365,Woodland Hospital,27,Female,Emergency,Scheduled,Low,2,44.0,3,4,13400.41,Employer,Routine,No,4.0,No
+WH0366,Woodland Hospital,43,Female,Neurology,Emergency,High,7,57.0,1,9,71841.68,Government,Routine,Yes,3.0,Yes
+WH0367,Woodland Hospital,81,Female,Pediatrics,Scheduled,Moderate,3,48.0,1,3,31059.03,Private,Further Care,No,3.0,Yes
+WH0368,Woodland Hospital,79,Male,Orthopedics,Emergency,Moderate,5,55.0,2,2,47502.76,Government,Further Care,No,4.0,Yes
+WH0369,Woodland Hospital,67,Male,Orthopedics,Emergency,Moderate,7,51.0,2,3,61489.22,Employer,Further Care,No,3.0,No
+WH0370,Woodland Hospital,31,Male,General Medicine,Emergency,Low,1,47.0,4,0,15458.03,Private,Routine,No,2.0,Yes
+WH0371,Woodland Hospital,42,Male,Neurology,Emergency,High,5,61.0,2,7,63038.68,Private,Routine,No,4.0,Yes
+WH0372,Woodland Hospital,29,Male,Cardiology,Scheduled,Moderate,3,28.0,1,5,40135.5,,Routine,No,4.0,No
+WH0373,Woodland Hospital,40,Male, Emergency ,Emergency,Moderate,3,91.0,1,5,39746.16,Private,Routine,No,2.0,Yes
+WH0374,Woodland Hospital,69,Male,General Medicine,Scheduled,Low,1,19.0,2,3,18760.83,Private,Routine,No,3.0,Yes
+WH0375,Woodland Hospital,28,Male,General Medicine,Scheduled,Moderate,2,30.0,3,6,37389.42,Private,Routine,No,5.0,Yes
+WH0376,Woodland Hospital,46,Male,Cardiology,Scheduled,Low,4,36.0,2,3,47478.59,Private,Routine,No,4.0,No
+WH0377,Woodland Hospital,47,Female,General Medicine,Scheduled,Moderate,4,44.0,4,0,42420.1,Employer,Routine,No,5.0,Yes
+WH0378,Woodland Hospital,45,Female,Cardiology,Scheduled,Low,1,20.0,0,6,29559.1,Government,Routine,No,5.0,Yes
+WH0379,Woodland Hospital,69,Male,Cardiology,Emergency,Low,2,49.0,3,2,27085.8,Government,Routine,No,3.0,Yes
+WH0380,Woodland Hospital,56,Female,Cardiology,Scheduled,Moderate,5,21.0,2,3,46555.59,Private,Routine,No,3.0,Yes
+WH0381,Woodland Hospital,63,Female,Cardiology,Emergency,Moderate,4,39.0,1,7,51085.72,Government,Routine,Yes,3.0,Yes
+WH0382,Woodland Hospital,23,Female,Orthopedics,Scheduled,Moderate,2,22.0,1,3,38705.58,Government,Routine,Yes,4.0,No
+WH0383,Woodland Hospital,69,Male,Neurology,Emergency,High,7,60.0,2,5,67523.6,Government,Routine,No,4.0,Yes
+WH0384,Woodland Hospital,34,Female,Neurology,Scheduled,Low,2,39.0,3,0,21823.45,Government,Routine,Yes,4.0,Yes
+WH0385,Woodland Hospital,24,Female,General Medicine,Scheduled,Moderate,4,47.0,1,1,35441.48,Self-pay,Routine,No,4.0,No
+WH0386,Woodland Hospital,51,Female,Orthopedics,Emergency,High,6,63.0,2,6,54141.32,Private,Further Care,No,3.0,Yes
+WH0387,Woodland Hospital,45,Female,General Medicine,Emergency,Low,2,67.0,4,1,20148.82,Employer,Routine,Yes,3.0,Yes
+WH0388,Woodland Hospital,76,Male,Emergency,Emergency,Moderate,6,64.0,1,0,39162.22,Government,Routine,No,3.0,Yes
+WH0389,Woodland Hospital,22,Female,Cardiology,Emergency,High,6,50.0,2,7,66968.97,Private,Further Care,No,3.0,Yes
+WH0390,Woodland Hospital,57,Female,Cardiology,Emergency,Moderate,6,64.0,1,6,62598.06,Government,Routine,No,3.0,Yes
+WH0391,Woodland Hospital,32,Female,Pediatrics,Emergency,High,6,79.0,3,2,50090.76,Private,Routine,No,5.0,Yes
+WH0392,Woodland Hospital,38,Male,Pediatrics,Scheduled,High,4,58.0,0,1,49320.89,Government,Routine,No,4.0,No
+WH0393,Woodland Hospital,60,Female,Cardiology,Emergency,Moderate,3,52.0,1,5,57711.03,Self-pay,Routine,No,3.0,Yes
+WH0394,Woodland Hospital,24,Other,Emergency,Emergency,Moderate,6,39.0,2,3,43611.08,Self-pay,Routine,No,4.0,Yes
+WH0395,Woodland Hospital,30,Female,General Medicine,Emergency,Moderate,9,53.0,2,2,62525.0,Self-pay,Routine,No,2.0,Yes
+WH0396,Woodland Hospital,33,Female,Orthopedics,Emergency,High,7,44.0,2,1,70058.62,Employer,Routine,Yes,4.0,Yes
+WH0397,Woodland Hospital,50,Male,Emergency,Emergency,Moderate,8,19.0,2,3,57131.79,Employer,Further Care,No,3.0,Yes
+WH0398,Woodland Hospital,43,Male,General Medicine,Scheduled,Moderate,2,55.0,2,1,15871.96,Government,Routine,Yes,3.0,Yes
+WH0399,Woodland Hospital,51,Female,Emergency,Scheduled,Moderate,3,17.0,3,2,36255.56,Private,Routine,No,4.0,Yes
+WH0400,Woodland Hospital,24,Female,Cardiology,Scheduled,Low,1,17.0,1,2,24885.63,Employer,Routine,No,4.0,Yes
+WH0401,Woodland Hospital,84,Other,General Medicine,Emergency,High,7,47.0,3,8,65319.09,Private,Routine,Yes,3.0,Yes
+WH0402,Woodland Hospital,53,Male,Orthopedics,Emergency,Low,2,40.0,0,3,22154.84,Private,Routine,No,3.0,Yes
+WH0403,Woodland Hospital,61,Male,Emergency,Scheduled,Low,2,7.0,0,1,12748.75,Government,Routine,Yes,5.0,Yes
+WH0404,Woodland Hospital,49,Male,Orthopedics,Scheduled,Low,3,35.0,5,5,33187.39,Private,Further Care,No,4.0,Yes
+WH0405,Woodland Hospital,50,Male,Cardiology,Emergency,Moderate,4,66.0,1,8,47727.98,Private,Routine,Yes,4.0,Yes
+WH0406,Woodland Hospital,90,Male,Emergency,Emergency,Moderate,6,63.0,1,4,40102.67,Government,Routine,No,3.0,No
+WH0407,Woodland Hospital,42,Male,Emergency,Emergency,High,4,53.0,5,7,45306.45,Self-pay,Routine,No,3.0,Yes
+WH0408,Woodland Hospital,66,Female,Cardiology,Scheduled,Moderate,4,51.0,1,4,52556.38,Private,Further Care,No,5.0,Yes
+WH0409,Woodland Hospital,59,Male,Orthopedics,Emergency,Low,2,42.0,3,3,20696.32,Private,Routine,No,5.0,Yes
+WH0410,Woodland Hospital,22,Female,Pediatrics,Emergency,Moderate,3,39.0,0,7,34589.2,Self-pay,Routine,No,3.0,Yes
+WH0411,Woodland Hospital,36,Male,Emergency,Emergency,Low,3,30.0,0,3,26708.28,Self-pay,Routine,No,3.0,Yes
+WH0412,Woodland Hospital,51,Male,Orthopedics,Scheduled,Moderate,4,39.0,0,3,46577.0,Private,Routine,No,4.0,Yes
+WH0413,Woodland Hospital,88,Male,Orthopedics,Emergency,High,5,46.0,1,10,65142.18,Private,Routine,Yes,2.0,Yes
+WH0414,Woodland Hospital,59,Female,Neurology,Scheduled,Moderate,2,59.0,2,3,40736.68,Government,Routine,No,4.0,Yes
+WH0415,Woodland Hospital,30,Female,Neurology,Emergency,Moderate,3,54.0,0,4,37975.3,Private,Routine,Yes,4.0,Yes
+WH0416,Woodland Hospital,44,Female,General Medicine,Scheduled,Moderate,2,18.0,3,3,32483.15,Self-pay,Routine,No,4.0,Yes
+WH0417,Woodland Hospital,40,Female,General Medicine,Emergency,High,7,47.0,0,6,64813.55,Private,Routine,No,3.0,Yes
+WH0418,Woodland Hospital,27,Male,Emergency,Scheduled,Moderate,4,45.0,2,5,38569.04,Government,Further Care,No,4.0,No
+WH0419,Woodland Hospital,92,Male,Neurology,Emergency,Moderate,5,57.0,1,5,52717.85,Employer,Routine,No,4.0,Yes
+WH0420,Woodland Hospital,31,Female,Emergency,Emergency,High,5,74.0,0,5,50211.57,Private,Routine,Yes,3.0,Yes
+WH0421,Woodland Hospital,26,Male,Cardiology,Emergency,High,5,49.0,0,5,61295.43,Self-pay,Routine,No,3.0,Yes
+WH0422,Woodland Hospital,47,Male,Neurology,Scheduled,Low,2,14.0,2,2,28143.07,Employer,Routine,No,4.0,Yes
+WH0423,Woodland Hospital,58,Female,General Medicine,Emergency,Low,2,77.0,0,1,19213.81,Government,Routine,No,4.0,Yes
+WH0424,Woodland Hospital,36,Male,Orthopedics,Scheduled,Moderate,2,32.0,2,6,38177.27,Government,Routine,No,5.0,No
+WH0425,Woodland Hospital,45,Male,Orthopedics,Emergency,High,4,21.0,2,9,59009.46,Private,Routine,No,4.0,Yes
+WH0426,Woodland Hospital,52,Female,General Medicine,Emergency,Low,1,67.0,2,0,9959.46,Government,Routine,Yes,3.0,Yes
+WH0427,Woodland Hospital,58,Female,Pediatrics,Emergency,Low,1,30.0,0,3,17373.73,Self-pay,Routine,No,3.0,Yes
+WH0428,Woodland Hospital,60,Male,Orthopedics,Scheduled,High,8,29.0,2,5,72000.17,Private,Routine,No,4.0,No
+WH0429,Woodland Hospital,60,Female,Pediatrics,Emergency,Low,4,69.0,0,0,32860.79,Private,Routine,No,3.0,No
+WH0430,Woodland Hospital,59,Male,General Medicine,Emergency,Moderate,3,57.0,3,5,40791.84,Private,Routine,No,4.0,Yes
+WH0431,Woodland Hospital,8,Female,Emergency,Emergency,High,8,62.0,2,8,57887.82,Government,Routine,No,4.0,Yes
+WH0432,Woodland Hospital,47,Female,General Medicine,Emergency,Moderate,6,65.0,4,5,45580.81,Government,Routine,No,4.0,Yes
+WH0433,Woodland Hospital,58,Male,Cardiology,Scheduled,Moderate,3,33.0,0,4,41815.37,Self-pay,Routine,No,4.0,Yes
+WH0434,Woodland Hospital,39,Male,General Medicine,Scheduled,High,6,64.0,1,7,60193.8,Self-pay,Routine,Yes,3.0,Yes
+WH0435,Woodland Hospital,67,Male,General Medicine,Scheduled,Low,3,50.0,0,2,26871.1,Government,Routine,No,4.0,Yes
+WH0436,Woodland Hospital,16,Male,Cardiology,Scheduled,High,4,47.0,1,4,58876.82,Government,Further Care,Yes,3.0,Yes
+WH0437,Woodland Hospital,37,Female,Cardiology,Emergency,High,6,57.0,2,3,67705.32,Self-pay,Further Care,Yes,3.0,Yes
+WH0438,Woodland Hospital,15,Female,Orthopedics,Scheduled,Moderate,4,55.0,2,3,44690.14,Private,Further Care,No,4.0,No
+WH0439,Woodland Hospital,33,Female,General Medicine,Emergency,Moderate,8,52.0,0,5,59695.38,Private,Routine,No,5.0,Yes
+WH0440,Woodland Hospital,1,Female,Emergency,Emergency,Moderate,4,45.0,1,5,33162.41,Self-pay,Routine,No,5.0,Yes
+WH0441,Woodland Hospital,33,Male,General Medicine,Scheduled,Moderate,7,31.0,1,2,54405.97,Government,Routine,No,4.0,Yes
+WH0442,Woodland Hospital,21,Female,Emergency,Emergency,Low,2,29.0,2,0,14728.45,Self-pay,Routine,No,4.0,Yes
+WH0443,Woodland Hospital,62,Female,Emergency,Emergency,Low,4,30.0,2,4,26043.62,Self-pay,Routine,No,5.0,No
+WH0444,Woodland Hospital,17,Female,General Medicine,Scheduled,Moderate,2,23.0,1,3,37742.39,Employer,Routine,No,4.0,Yes
+WH0445,Woodland Hospital,89,Male,Orthopedics,Emergency,High,6,63.0,3,6,59656.24,Employer,Further Care,No,3.0,Yes
+WH0446,Woodland Hospital,58,Male,Cardiology,Emergency,Low,3,48.0,2,5,36083.15,Private,Routine,No,4.0,No
+WH0447,Woodland Hospital,35,Male,Cardiology,Scheduled,Low,3,36.0,3,1,28239.55,Employer,Routine,No,3.0,Yes
+WH0448,Woodland Hospital,17,Female,General Medicine,Emergency,Moderate,3,36.0,2,5,39830.15,Employer,Further Care,No,5.0,Yes
+WH0449,Woodland Hospital,40,Female,General Medicine,Scheduled,High,4,49.0,0,8,51950.5,Private,Routine,No,4.0,Yes
+WH0450,Woodland Hospital,51,Other,Orthopedics,Scheduled,Low,4,38.0,3,1,35090.26,Government,Routine,No,4.0,Yes
+WH0451,Woodland Hospital,42,Female,Emergency,Emergency,Moderate,6,70.0,0,2,40556.79,Private,Routine,No,4.0,Yes
+WH0452,Woodland Hospital,39,Female,Emergency,Emergency,Moderate,4,76.0,1,0,34329.11,Employer,Routine,Yes,2.0,Yes
+WH0453,Woodland Hospital,31,Male,Cardiology,Scheduled,Low,1,58.0,1,4,25803.96,Private,Routine,Yes,5.0,Yes
+WH0454,Woodland Hospital,56,Female,General Medicine,Emergency,Moderate,4,43.0,1,3,40828.13,Self-pay,Routine,No,3.0,Yes
+WH0455,Woodland Hospital,26,Female,Emergency,Emergency,Moderate,4,44.0,1,4,44635.72,Government,Routine,No,3.0,Yes
+WH0456,Woodland Hospital,45,Male,Emergency,Scheduled,Moderate,3,25.0,2,1,22795.81,Government,Further Care,No,3.0,No
+WH0457,Woodland Hospital,45,Female,Neurology,Scheduled,Moderate,2,78.0,0,3,36451.62,Government,Routine,No,4.0,No
+WH0458,Woodland Hospital,40,Female,Orthopedics,Scheduled,Moderate,4,38.0,3,4,49417.35,Self-pay,Routine,No,4.0,Yes
+WH0459,Woodland Hospital,33,Male,Pediatrics,Scheduled,Low,1,54.0,2,2,19056.09,Government,Routine,No,2.0,Yes
+WH0460,Woodland Hospital,55,Female,Cardiology,Emergency,Low,2,44.0,2,2,25465.84,Government,Routine,No,5.0,No
+WH0461,Woodland Hospital,45,Male,Orthopedics,Emergency,Moderate,6,21.0,0,6,59608.09,Government,Routine,No,4.0,Yes
+WH0462,Woodland Hospital,52,Female,General Medicine,Scheduled,High,4,41.0,0,7,53747.93,Self-pay,Routine,Yes,2.0,Yes
+WH0463,Woodland Hospital,26,Female,General Medicine,Emergency,Moderate,6,69.0,1,2,42059.35,Government,Further Care,No,4.0,Yes
+WH0464,Woodland Hospital,49,Female,Emergency,Emergency,Moderate,4,51.0,1,4,32510.93,Government,Routine,No,5.0,No
+WH0465,Woodland Hospital,41,Female,General Medicine,Scheduled,High,4,27.0,3,4,52160.73,,Routine,Yes,4.0,No
+WH0466,Woodland Hospital,22,Female,Orthopedics,Emergency,Low,2,22.0,1,3,19516.48,Government,Routine,No,4.0,No
+WH0467,Woodland Hospital,68,Male,Orthopedics,Emergency,Low,5,39.0,2,1,35215.42,Self-pay,Routine,No,4.0,Yes
+WH0468,Woodland Hospital,58,Male,General Medicine,Emergency,Moderate,3,62.0,0,2,37271.93,Employer,Further Care,No,2.0,Yes
+WH0469,Woodland Hospital,64,Male,General Medicine,Emergency,High,6,19.0,1,6,58171.48,Government,Routine,No,4.0,No
+WH0470,Woodland Hospital,23,Female,General Medicine,Emergency,Moderate,5,32.0,4,5,56645.56,Private,Routine,Yes,3.0,No
+WH0471,Woodland Hospital,43,Female,Cardiology,Scheduled,Low,7,6.0,0,3,48291.25,Employer,Routine,No,5.0,Yes
+WH0472,Woodland Hospital,57,Female,Emergency,Scheduled,Moderate,3,37.0,1,4,31248.44,Government,Routine,No,4.0,Yes
+WH0473,Woodland Hospital,70,Female,General Medicine,Scheduled,Moderate,6,42.0,4,2,49371.58,Self-pay,Routine,No,3.0,Yes
+WH0474,Woodland Hospital,45,Other,Orthopedics,Scheduled,Low,3,51.0,1,2,29498.56,Self-pay,Routine,No,4.0,Yes
+WH0475,Woodland Hospital,29,Female,Cardiology,Scheduled,High,4,34.0,3,4,52843.66,Private,Routine,Yes,4.0,Yes
+WH0476,Woodland Hospital,49,Female,Pediatrics,Emergency,High,7,52.0,0,9,59114.23,Private,Further Care,No,4.0,No
+WH0477,Woodland Hospital,78,Female,Pediatrics,Scheduled,Moderate,3,9.0,1,4,27569.97,Government,Further Care,Yes,4.0,Yes
+WH0478,Woodland Hospital,36,Male,Cardiology,Emergency,Moderate,3,68.0,0,7,42779.81,Self-pay,Routine,No,4.0,Yes
+WH0479,Woodland Hospital,4,Female,Pediatrics,Emergency,High,10,45.0,5,5,76223.36,Government,Routine,Yes,4.0,No
+WH0480,Woodland Hospital,46,Female,Neurology,Scheduled,Moderate,6,21.0,2,1,48869.35,Self-pay,Routine,Yes,4.0,Yes
+WH0481,Woodland Hospital,11,Female,Emergency,Emergency,Moderate,6,66.0,0,6,31855.33,Self-pay,Routine,Yes,5.0,No
+WH0482,Woodland Hospital,32,Male,Pediatrics,Scheduled,High,7,67.0,0,6,69681.36,Self-pay,Further Care,Yes,4.0,Yes
+WH0483,Woodland Hospital,37,Male,Emergency,Emergency,Moderate,7,81.0,5,3,47415.03,Private,Further Care,Yes,4.0,No
+WH0484,Woodland Hospital,29,Female,Neurology,Emergency,Low,3,39.0,0,3,31204.78,Government,Routine,No,3.0,No
+WH0485,Woodland Hospital,1,Female,Pediatrics,Emergency,Low,5,51.0,0,1,37642.56,Self-pay,Routine,No,4.0,Yes
+WH0486,Woodland Hospital,11,Female,Cardiology,Emergency,Low,2,47.0,0,3,29669.98,Private,Routine,No,3.0,Yes
+WH0487,Woodland Hospital,71,Female,Emergency,Emergency,Moderate,8,41.0,3,4,50289.19,Self-pay,Routine,No,4.0,Yes
+WH0488,Woodland Hospital,65,Female,Emergency,Emergency,High,6,74.0,2,7,56020.02,Self-pay,Routine,No,3.0,Yes
+WH0489,Woodland Hospital,66,Male,Cardiology,Emergency,Moderate,7,57.0,3,3,59971.47,Employer,Further Care,No,3.0,Yes
+WH0490,Woodland Hospital,35,Female,Orthopedics,Scheduled,Low,1,37.0,0,1,15610.29,Government,Further Care,No,4.0,No
+WH0491,Woodland Hospital,39,Female,Orthopedics,Emergency,High,9,69.0,1,3,72330.03,Employer,Routine,Yes,3.0,Yes
+WH0492,Woodland Hospital,43,Female,Cardiology,Emergency,Moderate,6,57.0,0,5,49541.87,Private,Further Care,No,4.0,Yes
+WH0493,Woodland Hospital,22,Female,Neurology,Emergency,High,7,44.0,1,3,65539.27,Self-pay,Routine,No,4.0,Yes
+WH0494,Woodland Hospital,49,Female,Orthopedics,Emergency,High,7,60.0,0,6,67298.23,Government,Routine,Yes,,Yes
+WH0495,Woodland Hospital,38,Other,Cardiology,Scheduled,Moderate,2,45.0,1,6,35526.16,Employer,Routine,No,4.0,Yes
+WH0496,Woodland Hospital,33,Other,General Medicine,Emergency,High,7,44.0,1,11,67215.76,Self-pay,Routine,No,4.0,Yes
+WH0497,Woodland Hospital,55,Male,Cardiology,Emergency,Low,3,53.0,7,1,27571.89,Private,Routine,No,4.0,No
+WH0498,Woodland Hospital,19,Male,General Medicine,Emergency,Low,3,40.0,3,1,15055.07,Self-pay,Routine,No,3.0,Yes
+WH0499,Woodland Hospital,31,Female,General Medicine,Scheduled,Moderate,3,36.0,1,6,29998.68,Private,Routine,No,3.0,Yes
+WH0500,Woodland Hospital,29,Female,Emergency,Scheduled,Low,2,42.0,2,5,17871.23,Government,Routine,No,3.0,Yes
+WH0501,Woodland Hospital,19,Other,Orthopedics,Emergency,Low,5,66.0,2,1,32472.99,Self-pay,Routine,No,4.0,Yes
+WH0502,Woodland Hospital,37,Male,Emergency,Scheduled,Low,2,27.0,3,1,16965.26,Government,Routine,No,5.0,Yes
+WH0503,Woodland Hospital,61,Female,General Medicine,Emergency,Moderate,3,33.0,0,3,36742.32,Government,Routine,No,4.0,No
+WH0504,Woodland Hospital,72,Male,Cardiology,Scheduled,Low,6,29.0,2,2,49461.35,Self-pay,Routine,No,4.0,Yes
+WH0505,Woodland Hospital,9,Male,Pediatrics,Emergency,Low,2,34.0,2,2,24284.33,Government,Routine,No,5.0,Yes
+WH0506,Woodland Hospital,47,Male,General Medicine,Scheduled,Moderate,5,50.0,1,4,45295.81,Self-pay,Routine,Yes,4.0,Yes
+WH0507,Woodland Hospital,48,Female,Orthopedics,Scheduled,Moderate,3,27.0,0,3,45436.35,Self-pay,Further Care,No,4.0,Yes
+WH0508,Woodland Hospital,51,Female,Emergency,Emergency,High,8,46.0,5,6,65788.45,Private,Routine,Yes,5.0,No
+WH0509,Woodland Hospital,41,Male,Orthopedics,Emergency,Moderate,6,79.0,2,4,45665.02,Employer,Routine,No,5.0,Yes
+WH0510,Woodland Hospital,67,Male,Neurology,Scheduled,Low,4,21.0,2,2,31345.72,Government,Routine,No,4.0,Yes
+WH0511,Woodland Hospital,82,Male,Cardiology,Scheduled,High,6,35.0,3,4,62792.22,Self-pay,Routine,Yes,4.0,Yes
+WH0512,Woodland Hospital,32,Male,Emergency,Scheduled,Low,2,66.0,0,1,18728.55,Employer,Routine,No,4.0,Yes
+WH0513,Woodland Hospital,48,Male,Pediatrics,Scheduled,High,4,27.0,1,3,45443.13,Government,Routine,No,5.0,Yes
+WH0514,Woodland Hospital,28,Female,Pediatrics,Scheduled,Moderate,9,63.0,1,2,51875.83,Private,Routine,No,3.0,Yes
+WH0515,Woodland Hospital,56,Female,Cardiology,Emergency,Low,3,54.0,1,1,31957.71,Government,Routine,No,4.0,Yes
+WH0516,Woodland Hospital,30,Female,Orthopedics,Emergency,Moderate,5,41.0,0,3,40130.39,Private,Routine,Yes,4.0,Yes
+WH0517,Woodland Hospital,19,Male,Orthopedics,Emergency,Moderate,5,46.0,3,5,51799.51,Government,Routine,Yes,4.0,Yes
+WH0518,Woodland Hospital,72,Female,Emergency,Emergency,High,5,51.0,2,6,43037.21,Government,Further Care,Yes,3.0,Yes
+WH0519,Woodland Hospital,53,Female,Emergency,Emergency,High,8,56.0,1,5,65095.18,Private,Routine,No,4.0,Yes
+WH0520,Woodland Hospital,45,Male,orthopedics,Emergency,High,5,59.0,0,4,58545.99,Employer,Routine,No,,No
+WH0521,Woodland Hospital,25,Male,pediatrics,Scheduled,Low,1,54.0,1,5,11251.94,Self-pay,Routine,No,4.0,No
+WH0522,Woodland Hospital,27,Male,Emergency,Emergency,Moderate,5,49.0,0,4,48145.18,Government,Further Care,No,4.0,Yes
+WH0523,Woodland Hospital,60,Male,General Medicine,Scheduled,Moderate,3,52.0,3,5,40800.83,Private,Routine,Yes,3.0,Yes
+WH0524,Woodland Hospital,22,Male,Pediatrics,Emergency,Low,2,48.0,6,2,26308.67,Self-pay,Routine,No,4.0,Yes
+WH0525,Woodland Hospital,58,Male,Pediatrics,Scheduled,Moderate,2,45.0,0,2,28512.15,Government,Routine,No,3.0,Yes
+WH0526,Woodland Hospital,26,Male,Neurology,Emergency,Moderate,4,41.0,1,2,48650.64,Employer,Routine,Yes,4.0,Yes
+WH0527,Woodland Hospital,31,Male,Neurology,Scheduled,High,4,54.0,0,5,61212.0,Private,Routine,No,4.0,Yes
+WH0528,Woodland Hospital,34,Male,General Medicine,Scheduled,Moderate,4,51.0,0,3,34084.65,Employer,Routine,No,4.0,Yes
+WH0529,Woodland Hospital,73,Male,Cardiology,Emergency,Low,4,59.0,4,3,26936.81,Employer,Routine,No,4.0,Yes
+WH0530,Woodland Hospital,58,Male,General Medicine,Emergency,Moderate,3,65.0,0,4,36892.65,Government,Further Care,No,4.0,Yes
+WH0531,Woodland Hospital,12,Female,Neurology,Emergency,Moderate,3,67.0,2,3,46355.96,Government,Routine,No,3.0,No
+WH0532,Woodland Hospital,73,Male,Orthopedics,Emergency,Low,4,64.0,2,0,28074.61,Private,Routine,No,5.0,Yes
+WH0533,Woodland Hospital,25,Male,Pediatrics,Scheduled,Low,1,28.0,2,6,26110.99,Government,Routine,No,4.0,Yes
+WH0534,Woodland Hospital,57,Male,Orthopedics,Emergency,Low,7,48.0,2,3,45225.66,Private,Routine,No,4.0,No
+WH0535,Woodland Hospital,43,Male,General Medicine,Scheduled,Moderate,5,23.0,1,5,51056.09,Self-pay,Routine,No,3.0,Yes
+WH0536,Woodland Hospital,71,Male,Neurology,Scheduled,Low,2,12.0,0,1,19019.29,Private,Routine,No,4.0,Yes
+WH0537,Woodland Hospital,36,Female,Neurology,Scheduled,High,6,54.0,1,9,63307.08,Government,Routine,No,3.0,No
+WH0538,Woodland Hospital,15,Male,Pediatrics,Emergency,High,6,61.0,1,8,58048.08,Private,Routine,Yes,5.0,Yes
+WH0539,Woodland Hospital,49,Female,Neurology,Emergency,High,5,77.0,2,3,58643.75,Government,Further Care,No,3.0,No
+WH0540,Woodland Hospital,51,Male,General Medicine,Scheduled,Moderate,5,41.0,1,2,52509.27,Private,Routine,No,4.0,Yes
+WH0541,Woodland Hospital,32,Female,General Medicine,Emergency,Moderate,3,44.0,1,6,34867.34,Private,Routine,No,4.0,Yes
+WH0542,Woodland Hospital,46,Other,Emergency,Scheduled,High,8,36.0,1,9,64114.91,Government,Routine,Yes,4.0,Yes
+WH0543,Woodland Hospital,59,Female,General Medicine,Emergency,Moderate,5,36.0,1,6,51242.88,Self-pay,Routine,No,4.0,Yes
+WH0544,Woodland Hospital,52,Female,Orthopedics,Emergency,Low,2,26.0,2,3,32999.55,Self-pay,Routine,No,4.0,Yes
+WH0545,Woodland Hospital,51,Other,Emergency,Emergency,Moderate,3,73.0,1,3,26278.66,Private,Routine,No,3.0,No
+WH0546,Woodland Hospital,35,Female,Orthopedics,Emergency,Low,3,35.0,2,0,32107.78,Employer,Routine,No,5.0,Yes
+WH0547,Woodland Hospital,65,Female,Emergency,Emergency,Low,2,59.0,1,1,14370.36,Self-pay,Routine,No,5.0,Yes
+WH0548,Woodland Hospital,27,Male,Emergency,Emergency,Moderate,4,58.0,1,2,36088.97,Self-pay,Routine,Yes,4.0,Yes
+WH0549,Woodland Hospital,88,Male,Orthopedics,Emergency,Moderate,5,35.0,2,5,50041.6,Employer,Routine,Yes,4.0,Yes
+WH0550,Woodland Hospital,39,Male,Cardiology,Emergency,Moderate,3,61.0,0,6,57310.67,Government,Routine,No,3.0,No
+WH0551,Woodland Hospital,42,Female,General Medicine,Scheduled,Moderate,4,50.0,1,4,44007.79,Private,Routine,No,4.0,Yes
+WH0552,Woodland Hospital,43,Male,Emergency,Scheduled,High,5,30.0,1,7,51751.77,Self-pay,Routine,Yes,3.0,Yes
+WH0553,Woodland Hospital,18,Female,Neurology,Scheduled,Low,2,39.0,1,0,30143.58,Employer,Further Care,No,4.0,Yes
+WH0554,Woodland Hospital,19,Male,Emergency,Scheduled,Moderate,4,66.0,1,7,39683.51,Government,Routine,No,4.0,Yes
+WH0555,Woodland Hospital,29,Male,Neurology,Emergency,High,6,46.0,1,2,64191.44,Private,Further Care,No,4.0,Yes
+WH0556,Woodland Hospital,55,Female,General Medicine,Emergency,Low,7,59.0,0,1,48768.83,Private,Routine,No,4.0,Yes
+WH0557,Woodland Hospital,57,Male,Orthopedics,Emergency,Low,2,44.0,0,1,23576.76,Government,Routine,No,4.0,Yes
+WH0558,Woodland Hospital,57,Male,Pediatrics,Emergency,Moderate,5,69.0,3,3,42862.51,Government,Routine,No,3.0,Yes
+WH0559,Woodland Hospital,31,Male,Emergency,Emergency,Low,4,22.0,2,4,24953.0,Employer,Further Care,No,4.0,Yes
+WH0560,Woodland Hospital,61,Female,General Medicine,Scheduled,Moderate,6,35.0,5,3,44054.25,Government,Further Care,No,5.0,Yes
+WH0561,Woodland Hospital,58,Female,General Medicine,Emergency,Moderate,4,48.0,2,5,40609.85,Private,Routine,No,4.0,No
+WH0562,Woodland Hospital,42,Male,General Medicine,Scheduled,Moderate,4,48.0,2,4,48107.42,Employer,Routine,Yes,5.0,Yes
+WH0563,Woodland Hospital,54,Male,Cardiology,Emergency,High,7,51.0,2,11,66733.95,Private,Routine,Yes,2.0,Yes
+WH0564,Woodland Hospital,36,Female,General Medicine,Emergency,Moderate,4,58.0,1,4,38260.17,Employer,Routine,No,4.0,Yes
+WH0565,Woodland Hospital,42,Female,General Medicine,Emergency,Moderate,4,45.0,0,5,36934.96,Government,Routine,No,4.0,Yes
+WH0566,Woodland Hospital,43,Female,Orthopedics,Scheduled,Low,2,56.0,1,2,26922.18,Employer,Routine,No,5.0,Yes
+WH0567,Woodland Hospital,90,Female,Orthopedics,Emergency,High,8,33.0,4,8,71941.07,Employer,Routine,No,4.0,Yes
+WH0568,Woodland Hospital,51,Male,Cardiology,Emergency,High,8,61.0,1,3,64658.72,Government,Further Care,No,2.0,Yes
+WH0569,Woodland Hospital,79,Female,Emergency,Emergency,Moderate,5,54.0,2,3,42671.78,Government,Further Care,No,4.0,Yes
+WH0570,Woodland Hospital,60,Female,Cardiology,Scheduled,High,8,21.0,2,6,65710.09,Self-pay,Further Care,No,4.0,Yes
+WH0571,Woodland Hospital,39,Male,Emergency,Emergency,Moderate,4,35.0,0,5,34961.89,Government,Routine,Yes,4.0,Yes
+WH0572,Woodland Hospital,35,Female,General Medicine,Emergency,Moderate,4,37.0,2,4,39781.06,Private,Routine,No,4.0,Yes
+WH0573,Woodland Hospital,44,Male,Neurology,Emergency,High,6,58.0,0,6,69832.63,Private,Further Care,No,2.0,Yes
+WH0574,Woodland Hospital,28,Female,General Medicine,Scheduled,Low,6,32.0,1,2,35576.14,Employer,Routine,No,3.0,No
+WH0575,Woodland Hospital,58,Female,Emergency,Emergency,Low,3,48.0,2,2,21618.62,Private,Routine,No,3.0,Yes
+WH0576,Woodland Hospital,52,Female,Cardiology,Emergency,Moderate,4,44.0,3,4,49927.46,,Routine,No,3.0,Yes
+WH0577,Woodland Hospital,43,Male,Orthopedics,Emergency,Moderate,3,40.0,1,4,37453.14,Government,Routine,No,3.0,Yes
+WH0578,Woodland Hospital,61,Female,Neurology,Scheduled,Moderate,2,14.0,5,3,29950.31,Self-pay,Routine,No,4.0,Yes
+WH0579,Woodland Hospital,53,Male,General Medicine,Emergency,Moderate,4,45.0,2,4,37447.0,Self-pay,Routine,No,4.0,No
+WH0580,Woodland Hospital,28,Female,Pediatrics,Scheduled,Moderate,4,49.0,1,6,41275.34,Government,Routine,No,3.0,No
+WH0581,Woodland Hospital,63,Female,Neurology,Emergency,High,9,63.0,1,4,72621.38,Private,Routine,Yes,3.0,No
+WH0582,Woodland Hospital,33,Male,General Medicine,Scheduled,High,4,29.0,0,9,48108.03,Government,Routine,Yes,3.0,Yes
+WH0583,Woodland Hospital,58,Female,General Medicine,Emergency,High,9,56.0,2,3,72446.12,Government,Routine,No,3.0,Yes
+WH0584,Woodland Hospital,67,Male,General Medicine,Emergency,Low,5,46.0,0,0,40598.51,Government,Further Care,Yes,4.0,No
+WH0585,Woodland Hospital,23,Female,General Medicine,Scheduled,Low,2,36.0,1,1,21955.09,Government,Routine,Yes,4.0,No
+WH0586,Woodland Hospital,54,Male,Orthopedics,Emergency,High,4,55.0,2,2,49476.48,Private,Routine,No,4.0,Yes
+WH0587,Woodland Hospital,40,Male,Cardiology,Emergency,Moderate,3,76.0,1,4,42875.13,Government,Routine,No,3.0,No
+WH0588,Woodland Hospital,50,Male,Neurology,Scheduled,Low,5,39.0,2,0,41787.83,Self-pay,Routine,No,4.0,Yes
+WH0589,Woodland Hospital,44,Male,Cardiology,Scheduled,Moderate,8,56.0,4,4,68458.1,Private,Routine,No,4.0,No
+WH0590,Woodland Hospital,62,Female,Orthopedics,Scheduled,Low,2,39.0,2,2,29953.56,Government,Routine,No,,No
+WH0591,Woodland Hospital,40,Female,General Medicine,Emergency,Moderate,5,34.0,1,3,46527.26,Private,Routine,Yes,4.0,Yes
+WH0592,Woodland Hospital,21,Female,Cardiology,Emergency,Low,2,49.0,2,4,35046.83,Private,Routine,No,5.0,Yes
+WH0593,Woodland Hospital,66,Male,Orthopedics,Emergency,High,9,60.0,3,4,74541.51,Employer,Routine,Yes,3.0,Yes
+WH0594,Woodland Hospital,74,Male,Cardiology,Emergency,High,8,34.0,1,3,69119.93,Government,Routine,No,5.0,Yes
+WH0595,Woodland Hospital,29,Male,General Medicine,Emergency,Low,6,43.0,2,2,33993.21,Private,Routine,No,4.0,Yes
+WH0596,Woodland Hospital,42,Female,General Medicine,Emergency,Moderate,3,37.0,4,3,36041.53,,Routine,No,4.0,Yes
+WH0597,Woodland Hospital,26,Male,Orthopedics,Emergency,Moderate,8,42.0,2,2,59779.02,Government,Routine,Yes,3.0,Yes
+WH0598,Woodland Hospital,69,Female,Neurology,Emergency,Moderate,10,39.0,3,2,71289.05,Government,Routine,Yes,4.0,Yes
+WH0599,Woodland Hospital,78,Female,Emergency,Emergency,High,8,67.0,2,8,65918.2,Government,Further Care,No,2.0,No
+WH0600,Woodland Hospital,54,Female,General Medicine,Scheduled,High,5,25.0,1,8,51368.54,Self-pay,Routine,No,2.0,No
+WH0601,Woodland Hospital,71,Male,Neurology,Emergency,High,5,60.0,1,1,50815.8,Employer,Routine,No,3.0,Yes
+WH0602,Woodland Hospital,38,Female,General Medicine,Emergency,High,5,50.0,1,5,58535.41,Private,Routine,Yes,4.0,Yes
+WH0603,Woodland Hospital,45,Female,Emergency,Scheduled,High,6,57.0,1,9,53935.93,Government,Routine,Yes,4.0,Yes
+WH0604,Woodland Hospital,43,Male,General Medicine,Emergency,Moderate,5,23.0,3,5,41746.67,Private,Routine,No,5.0,No
+WH0605,Woodland Hospital,42,Female,Neurology,Emergency,Low,2,42.0,0,2,29280.29,Self-pay,Routine,No,4.0,No
+WH0606,Woodland Hospital,51,Female,Cardiology,Scheduled,Low,5,11.0,2,3,42089.79,Government,Routine,No,5.0,Yes
+WH0607,Woodland Hospital,28,Male,Neurology,Emergency,Moderate,6,56.0,3,3,50060.99,Government,Routine,Yes,4.0,Yes
+WH0608,Woodland Hospital,80,Female,Cardiology,Emergency,Moderate,5,61.0,2,4,50272.55,Private,Further Care,No,3.0,Yes
+WH0609,Woodland Hospital,86,Female,General Medicine,Emergency,Low,5,14.0,1,4,36671.29,Government,Routine,No,5.0,Yes
+WH0610,Woodland Hospital,20,Female,General Medicine,Emergency,Low,2,46.0,0,1,17359.26,Government,Routine,No,5.0,Yes
+WH0611,Woodland Hospital,47,Male,General Medicine,Emergency,Moderate,4,102.0,4,5,37063.97,Government,Routine,No,4.0,Yes
+WH0612,Woodland Hospital,67,Male,Cardiology,Emergency,Low,7,45.0,1,2,48849.32,Private,Routine,No,3.0,Yes
+WH0613,Woodland Hospital,56,Female,Pediatrics,Emergency,Moderate,4,53.0,3,2,38720.09,Self-pay,Routine,No,4.0,Yes
+WH0614,Woodland Hospital,39,Female,Cardiology,Scheduled,Low,2,45.0,1,7,38924.87,Employer,Routine,No,5.0,Yes
+WH0615,Woodland Hospital,47,Female,General Medicine,Emergency,High,6,85.0,2,11,72081.66,Private,Further Care,No,2.0,No
+WH0616,Woodland Hospital,22,Male,General Medicine,Scheduled,Moderate,3,26.0,2,4,34034.75,Employer,Routine,No,4.0,No
+WH0617,Woodland Hospital,49,Male,Cardiology,Emergency,Low,2,,3,5,31346.05,Private,Routine,No,3.0,Yes
+WH0618,Woodland Hospital,52,Female,Orthopedics,Emergency,High,6,92.0,1,9,69221.05,Self-pay,Routine,No,4.0,Yes
+WH0619,Woodland Hospital,12,Male,General Medicine,Emergency,Moderate,4,63.0,1,3,40872.87,Private,Routine,No,5.0,Yes
+WH0620,Woodland Hospital,33,Female,Pediatrics,Scheduled,Low,3,48.0,2,1,25243.21,Private,Routine,No,4.0,Yes
+WH0621,Woodland Hospital,17,Female,Emergency,Scheduled,Moderate,2,72.0,1,3,23129.53,Government,Further Care,No,3.0,No
+WH0622,Woodland Hospital,79,Male,Emergency,Emergency,Moderate,4,29.0,3,2,38084.96,Employer,Routine,Yes,5.0,Yes
+WH0623,Woodland Hospital,17,Male,Emergency,Emergency,Low,2,41.0,2,2,19171.12,Private,Routine,No,5.0,Yes
+WH0624,Woodland Hospital,26,Male,Cardiology,Emergency,Low,1,63.0,3,3,25953.74,Government,Routine,No,3.0,Yes
+WH0625,Woodland Hospital,43,Female,General Medicine,Emergency,High,6,61.0,2,5,52954.12,Private,Routine,No,4.0,Yes
+WH0626,Woodland Hospital,34,Male,Orthopedics,Emergency,Low,2,33.0,3,1,24753.3,Government,Routine,No,2.0,No
+WH0627,Woodland Hospital,29,Female,Orthopedics,Emergency,Moderate,6,38.0,1,6,54047.66,Government,Routine,No,3.0,Yes
+WH0628,Woodland Hospital,37,Female,Orthopedics,Emergency,Moderate,4,81.0,4,2,38845.93,Government,Routine,No,,No
+WH0629,Woodland Hospital,43,Female,Cardiology,Scheduled,Low,1,46.0,1,2,25168.05,Private,Routine,No,4.0,No
+WH0630,Woodland Hospital,47,Female,Cardiology,Emergency,High,6,45.0,1,9,80514.29,Private,Routine,Yes,4.0,Yes
+WH0631,Woodland Hospital,52,Male,General Medicine,Scheduled,High,5,24.0,3,5,55576.92,Private,Routine,No,3.0,Yes
+WH0632,Woodland Hospital,23,Female,Emergency,Emergency,Moderate,3,44.0,0,6,30725.76,,Routine,No,3.0,Yes
+WH0633,Woodland Hospital,13,Female,Cardiology,Scheduled,Moderate,5,42.0,1,6,48456.07,Private,Routine,No,4.0,Yes
+WH0634,Woodland Hospital,46,Male,Cardiology,Emergency,Moderate,4,48.0,1,5,48796.46,Employer,Routine,No,3.0,Yes
+WH0635,Woodland Hospital,46,Male,Cardiology,Emergency,Moderate,5,64.0,0,5,53185.49,Self-pay,Routine,No,2.0,Yes
+WH0636,Woodland Hospital,57,Male,Orthopedics,Emergency,Moderate,4,76.0,1,8,50168.92,Private,Further Care,No,5.0,Yes
+WH0637,Woodland Hospital,63,Female,General Medicine,Emergency,Moderate,3,36.0,0,2,38091.44,Self-pay,Routine,No,2.0,Yes
+WH0638,Woodland Hospital,50,Female,Pediatrics,Emergency,Moderate,3,61.0,1,4,32917.86,Private,Routine,Yes,4.0,Yes
+WH0639,Woodland Hospital,24,Male,Neurology,Emergency,Moderate,5,85.0,1,3,53772.85,Employer,Further Care,No,2.0,Yes
+WH0640,Woodland Hospital,38,Male,Orthopedics,Scheduled,Moderate,4,73.0,2,6,44717.83,Employer,Routine,No,4.0,Yes
+WH0641,Woodland Hospital,25,Male,General Medicine,Emergency,Moderate,3,59.0,1,0,33674.09,Government,Routine,No,3.0,Yes
+WH0642,Woodland Hospital,30,Male,Cardiology,Scheduled,Low,2,55.0,2,7,33189.57,Government,Routine,No,4.0,Yes
+WH0643,Woodland Hospital,49,Male,Emergency,Scheduled,High,9,66.0,2,6,69657.71,Self-pay,Routine,No,3.0,Yes
+WH0644,Woodland Hospital,47,Male,General Medicine,Emergency,Low,1,54.0,1,3,17461.09,Self-pay,Routine,No,4.0,No
+WH0645,Woodland Hospital,85,Female,Neurology,Emergency,Moderate,5,34.0,3,3,51403.37,Private,Routine,No,4.0,Yes
+WH0646,Woodland Hospital,37,Male,Orthopedics,Emergency,High,5,92.0,2,5,59927.48,Private,Routine,No,2.0,Yes
+WH0647,Woodland Hospital,82,Male,General Medicine,Emergency,Low,2,46.0,0,1,19199.51,Employer,Routine,No,5.0,Yes
+WH0648,Woodland Hospital,64,Male,Emergency,Emergency,Moderate,3,65.0,1,3,31002.78,Government,Routine,No,3.0,Yes
+WH0649,Woodland Hospital,17,Male,Orthopedics,Scheduled,High,4,51.0,0,3,53206.42,Private,Routine,No,3.0,No
+WH0650,Woodland Hospital,30,Male,Neurology,Emergency,Low,2,31.0,1,3,25639.84,Private,Routine,No,5.0,Yes
+WH0651,Woodland Hospital,33,Female,Cardiology,Emergency,Low,2,53.0,1,5,31121.73,Employer,Routine,No,4.0,Yes
+WH0652,Woodland Hospital,33,Female,Cardiology,Emergency,High,7,72.0,2,7,66835.87,Government,Routine,Yes,3.0,Yes
+WH0653,Woodland Hospital,51,Male,Orthopedics,Emergency,Low,2,75.0,0,3,18745.11,Private,Routine,No,4.0,Yes
+WH0654,Woodland Hospital,84,Female,General Medicine,Emergency,Moderate,4,49.0,2,1,33546.81,Employer,Routine,No,5.0,Yes
+WH0655,Woodland Hospital,60,Female,Emergency,Emergency,Moderate,4,58.0,0,3,40044.8,Government,Routine,No,3.0,Yes
+WH0656,Woodland Hospital,33,Female,Cardiology,Scheduled,Low,5,61.0,3,3,37714.06,Private,Routine,No,3.0,Yes
+WH0657,Woodland Hospital,44,Female,Emergency,Scheduled,Moderate,6,61.0,1,1,36168.95,Government,Routine,No,4.0,Yes
+WH0658,Woodland Hospital,58,Female,Cardiology,Emergency,Low,5,67.0,1,4,38075.17,,Routine,No,4.0,No
+WH0659,Woodland Hospital,20,Male,Cardiology,Scheduled,Moderate,6,35.0,2,4,49413.64,Government,Routine,No,5.0,Yes
+WH0660,Woodland Hospital,61,Female,General Medicine,Emergency,Low,2,23.0,2,2,15339.02,Private,Routine,No,4.0,Yes
+WH0661,Woodland Hospital,48,Male,Orthopedics,Emergency,Low,3,31.0,2,2,22931.9,Employer,Routine,No,5.0,Yes
+WH0662,Woodland Hospital,62,Female,Neurology,Emergency,Low,1,64.0,6,1,23734.74,Self-pay,Routine,No,4.0,Yes
+WH0663,Woodland Hospital,21,Female,Cardiology,Scheduled,High,4,28.0,0,6,51295.58,Private,Routine,No,3.0,Yes
+WH0664,Woodland Hospital,7,Female,Cardiology,Scheduled,High,4,26.0,0,11,56963.96,Private,Routine,No,3.0,No
+WH0665,Woodland Hospital,67,Male,Pediatrics,Scheduled,Low,7,49.0,1,2,34225.01,Self-pay,Routine,No,4.0,Yes
+WH0666,Woodland Hospital,36,Male,General Medicine,Scheduled,Moderate,3,54.0,1,2,38061.45,Private,Routine,No,4.0,Yes
+WH0667,Woodland Hospital,47,Female,Cardiology,Emergency,Moderate,6,47.0,1,6,56936.68,Government,Routine,No,3.0,No
+WH0668,Woodland Hospital,33,Female,Neurology,Scheduled,Moderate,4,60.0,0,1,46059.5,Government,Routine,No,3.0,Yes
+WH0669,Woodland Hospital,27,Female,Pediatrics,Emergency,Moderate,5,54.0,1,4,40314.89,Private,Routine,No,4.0,Yes
+WH0670,Woodland Hospital,78,Male,General Medicine,Scheduled,Low,1,32.0,2,1,21196.54,Self-pay,Further Care,Yes,4.0,No
+WH0671,Woodland Hospital,16,Female,General Medicine,Emergency,Low,3,,1,2,23873.52,Private,Routine,No,4.0,Yes
+WH0672,Woodland Hospital,41,Male,Neurology,Emergency,Moderate,6,59.0,0,3,52245.62,Employer,Routine,No,3.0,Yes
+WH0673,Woodland Hospital,41,Male,General Medicine,Scheduled,Moderate,4,21.0,1,4,49030.39,Government,Routine,No,3.0,Yes
+WH0674,Woodland Hospital,55,Male,Cardiology,Scheduled,High,6,21.0,2,4,60297.17,Government,Further Care,Yes,4.0,Yes
+WH0675,Woodland Hospital,35,Female,Emergency,Scheduled,Moderate,4,9.0,1,2,31841.25,Government,Routine,No,4.0,No
+WH0676,Woodland Hospital,30,Male,Orthopedics,Emergency,High,12,125.0,2,3,82785.06,Government,Routine,Yes,3.0,No
+WH0677,Woodland Hospital,20,Male,Orthopedics,Scheduled,Low,1,8.0,1,2,15864.1,Private,Routine,No,4.0,Yes
+WH0678,Woodland Hospital,38,Male,Emergency,Emergency,Moderate,3,37.0,0,3,32584.23,Government,Routine,No,3.0,No
+WH0679,Woodland Hospital,40,Female,Cardiology,Scheduled,Moderate,3,16.0,2,6,35309.29,Employer,Routine,No,3.0,Yes
+WH0680,Woodland Hospital,52,Female,General Medicine,Emergency,Low,2,62.0,1,2,19927.04,Private,Routine,No,4.0,Yes
+WH0681,Woodland Hospital,10,Male,Pediatrics,Scheduled,Low,2,38.0,3,3,30639.86,Self-pay,Routine,No,4.0,Yes
+WH0682,Woodland Hospital,30,Male,Pediatrics,Emergency,High,7,52.0,3,3,51979.38,,Routine,No,3.0,No
+WH0683,Woodland Hospital,57,Male,Orthopedics,Emergency,High,6,59.0,1,6,62915.0,Employer,Routine,No,4.0,Yes
+WH0684,Woodland Hospital,82,Male,Emergency,Scheduled,Moderate,5,,6,3,34556.01,Private,Routine,No,3.0,Yes
+WH0685,Woodland Hospital,66,Female,General Medicine,Emergency,Low,5,82.0,2,2,39043.62,Government,Routine,No,4.0,No
+WH0686,Woodland Hospital,59,Female,Pediatrics,Emergency,High,5,74.0,2,5,48949.24,Government,Routine,No,3.0,Yes
+WH0687,Woodland Hospital,43,Female,Neurology,Emergency,Moderate,3,68.0,2,3,40176.1,Private,Routine,No,4.0,No
+WH0688,Woodland Hospital,53,Male,Emergency,Emergency,Moderate,6,27.0,1,6,52517.18,Private,Further Care,No,3.0,Yes
+WH0689,Woodland Hospital,37,Male,Emergency,Emergency,Moderate,5,58.0,1,1,37589.26,Self-pay,Routine,No,4.0,Yes
+WH0690,Woodland Hospital,71,Male,Emergency,Emergency,High,5,66.0,4,5,45305.63,Government,Routine,No,4.0,Yes
+WH0691,Woodland Hospital,7,Male,Cardiology,Emergency,High,5,75.0,0,2,57165.66,Government,Routine,No,2.0,No
+WH0692,Woodland Hospital,52,Male,Orthopedics,Scheduled,High,8,73.0,2,4,73033.64,Private,Routine,No,3.0,Yes
+WH0693,Woodland Hospital,1,Male,Emergency,Emergency,Moderate,7,14.0,1,4,46931.32,Private,Further Care,No,4.0,No
+WH0694,Woodland Hospital,63,Male,Cardiology,Emergency,Moderate,4,49.0,1,1,45690.02,Government,Routine,Yes,4.0,No
+WH0695,Woodland Hospital,52,Female,Pediatrics,Scheduled,Moderate,4,19.0,0,4,36989.02,Government,Routine,No,4.0,Yes
+WH0696,Woodland Hospital,24,Female,Pediatrics,Scheduled,Moderate,4,34.0,1,7,43604.32,Private,Routine,Yes,3.0,Yes
+WH0697,Woodland Hospital,39,Female,General Medicine,Emergency,Moderate,6,74.0,1,6,51328.95,Private,Routine,No,3.0,Yes
+WH0698,Woodland Hospital,50,Female,General Medicine,Emergency,Low,2,43.0,1,1,13021.0,Private,Routine,No,3.0,No
+WH0699,Woodland Hospital,47,Female,Orthopedics,Emergency,High,5,58.0,2,10,68589.37,Government,Routine,No,4.0,Yes
+WH0700,Woodland Hospital,74,Male,General Medicine,Emergency,Low,3,48.0,2,1,30534.5,Private,Routine,No,4.0,Yes
